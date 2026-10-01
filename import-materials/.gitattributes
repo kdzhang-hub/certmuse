@@ -1,0 +1,8 @@
+# Preserve imported source files byte for byte, including JSONL line endings.
+* -text
+*.pdf binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
