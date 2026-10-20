@@ -14,6 +14,10 @@ RUN --mount=type=cache,target=/pnpm/store \
     pnpm fetch --frozen-lockfile --store-dir /pnpm/store
 
 COPY web/admin/ ./
+# The source checkout may omit ignored production env files. Use the tracked
+# local-stack profile so API paths and client identity are always defined.
+COPY web/admin/.env.demo ./.env.production
+ENV VITE_APP_CLIENT_ID=e5cd7e4891bf95d1d19206ce24a7b32e
 RUN --mount=type=cache,target=/pnpm/store \
     pnpm install --offline --frozen-lockfile --store-dir /pnpm/store \
     && pnpm build
@@ -29,6 +33,9 @@ RUN --mount=type=cache,target=/pnpm/store \
     pnpm fetch --frozen-lockfile --store-dir /pnpm/store
 
 COPY web/student/ ./
+# This profile also isolates learner chunks under /student-assets/.
+COPY web/student/.env.demo ./.env.production
+ENV VITE_APP_CLIENT_ID=e5cd7e4891bf95d1d19206ce24a7b32e
 RUN --mount=type=cache,target=/pnpm/store \
     pnpm install --offline --frozen-lockfile --store-dir /pnpm/store \
     && pnpm build

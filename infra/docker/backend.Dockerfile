@@ -8,9 +8,10 @@ COPY backend/ ./
 
 # The cache is intentionally outside the resulting image. It speeds up repeat
 # builds without making the runtime image carry Maven or its dependency cache.
+# Use the Maven image's bundled `mvn` (3.9.x): the wrapper's distributionUrl
+# points at a domestic mirror that is unreachable through the build proxy.
 RUN --mount=type=cache,target=/root/.m2 \
-    chmod +x ./mvnw \
-    && ./mvnw -Pprod -pl ruoyi-admin -am package -DskipTests
+    mvn -Pprod -pl ruoyi-admin -am package -DskipTests
 
 FROM eclipse-temurin:21-jdk-alpine@sha256:1ff763083f2993d57d0bf374ab10bb3e2cb873af6c13a04458ebbd3e0337dc76
 

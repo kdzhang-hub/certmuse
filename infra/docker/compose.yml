@@ -93,6 +93,7 @@ services:
     environment:
       TZ: Asia/Shanghai
       SPRING_PROFILES_ACTIVE: prod
+      CERTMUSE_CAPTCHA_ENABLED: ${CERTMUSE_CAPTCHA_ENABLED:-true}
       MESSAGE_ENABLED: "true"
       MESSAGE_TRANSPORT: sse
       MESSAGE_PATH: /resource/message
@@ -108,6 +109,7 @@ services:
       CERTMUSE_AI_API_KEY: ${CERTMUSE_AI_API_KEY:-}
       CERTMUSE_AI_MODEL: ${CERTMUSE_AI_MODEL:-}
       CERTMUSE_AI_CHAT_COMPLETIONS_PATH: ${CERTMUSE_AI_CHAT_COMPLETIONS_PATH:-/v1/chat/completions}
+      CERTMUSE_JWT_SECRET_KEY: ${CERTMUSE_JWT_SECRET_KEY:-certmuse-local-dev-jwt-secret-please-change-0123456789}
       JAVA_OPTS: ${JAVA_OPTS:--Xms512m -Xmx1024m}
     ports:
       - "${BACKEND_PORT:-18080}:8080"
@@ -144,7 +146,9 @@ services:
       backend:
         condition: service_healthy
     healthcheck:
-      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1/"]
+      # BusyBox wget ignores the inherited NO_PROXY for 127.0.0.1 and would route
+      # the probe through the build proxy, so clear proxy vars for this local check.
+      test: ["CMD-SHELL", "http_proxy= https_proxy= HTTP_PROXY= HTTPS_PROXY= wget -q -O /dev/null http://127.0.0.1/"]
       interval: 10s
       timeout: 5s
       retries: 10
