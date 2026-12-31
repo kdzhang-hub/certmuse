@@ -1,3 +1,4 @@
+// 导入批次的考纲选项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 /**

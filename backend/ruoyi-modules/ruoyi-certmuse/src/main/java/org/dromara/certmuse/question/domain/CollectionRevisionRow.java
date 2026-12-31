@@ -1,3 +1,4 @@
+// 题集修订查询行。
 package org.dromara.certmuse.question.domain;
 
 import lombok.Data;

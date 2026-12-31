@@ -1,3 +1,4 @@
+// 题目提交审核门禁的单项问题。
 package org.dromara.certmuse.question.domain.vo;
 
 import com.fasterxml.jackson.annotation.JsonInclude;

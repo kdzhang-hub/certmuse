@@ -1,3 +1,4 @@
+// 导入业务异常（携带错误码）。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.catalog.domain.vo.ImportFieldErrorVo;

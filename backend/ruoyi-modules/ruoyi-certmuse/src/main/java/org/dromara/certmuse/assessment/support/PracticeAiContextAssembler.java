@@ -1,3 +1,4 @@
+// 用题目快照和历史消息组装模型请求。
 package org.dromara.certmuse.assessment.support;
 
 import java.io.ByteArrayOutputStream;

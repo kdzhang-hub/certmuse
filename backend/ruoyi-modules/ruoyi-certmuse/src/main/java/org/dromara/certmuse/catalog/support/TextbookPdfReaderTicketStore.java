@@ -1,3 +1,4 @@
+// 基于 Redis 的 PDF 阅读票据存储。
 package org.dromara.certmuse.catalog.support;
 
 import cn.hutool.crypto.digest.DigestUtil;

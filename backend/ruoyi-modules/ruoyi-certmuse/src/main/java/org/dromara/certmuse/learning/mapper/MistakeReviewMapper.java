@@ -1,3 +1,4 @@
+// 错题订正数据库访问。
 package org.dromara.certmuse.learning.mapper;
 
 import java.util.List;

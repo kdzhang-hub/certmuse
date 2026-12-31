@@ -1,3 +1,4 @@
+// 题集业务接口。
 package org.dromara.certmuse.question.service;
 
 import org.dromara.certmuse.question.domain.bo.CollectionQueryBo;

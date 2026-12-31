@@ -1,3 +1,4 @@
+// 教材 PDF 字节区间解析（支持分段续读）。
 package org.dromara.certmuse.catalog.support;
 
 /** A validated inclusive byte range for a private textbook PDF. */

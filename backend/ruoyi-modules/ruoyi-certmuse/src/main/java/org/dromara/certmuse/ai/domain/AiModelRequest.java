@@ -1,3 +1,4 @@
+// 与厂商无关的对话请求对象。
 package org.dromara.certmuse.ai.domain;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 单元测试：教材异常处理。
 package org.dromara.certmuse.catalog.controller;
 
 import org.dromara.certmuse.catalog.domain.vo.TextbookErrorVo;

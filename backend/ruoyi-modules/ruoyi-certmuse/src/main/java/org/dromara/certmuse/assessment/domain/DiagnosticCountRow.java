@@ -1,3 +1,4 @@
+// 首次诊断答题数量统计行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

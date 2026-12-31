@@ -1,3 +1,4 @@
+// 单元测试：教材校验器分支覆盖。
 package org.dromara.certmuse.catalog.validation;
 
 import org.dromara.certmuse.catalog.domain.TextbookKnowledgePointLookup;

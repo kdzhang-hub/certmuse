@@ -1,3 +1,4 @@
+// 模拟考试单题及作答状态。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

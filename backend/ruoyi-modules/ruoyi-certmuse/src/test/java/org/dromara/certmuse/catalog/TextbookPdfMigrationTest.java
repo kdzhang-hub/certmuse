@@ -1,3 +1,4 @@
+// 迁移测试：教材 PDF 相关迁移。
 package org.dromara.certmuse.catalog;
 
 import static org.assertj.core.api.Assertions.assertThat;

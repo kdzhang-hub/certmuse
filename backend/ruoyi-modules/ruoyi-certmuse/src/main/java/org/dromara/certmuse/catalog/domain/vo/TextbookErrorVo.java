@@ -1,3 +1,4 @@
+// 教材接口错误响应。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 题目 AI 评分细则行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

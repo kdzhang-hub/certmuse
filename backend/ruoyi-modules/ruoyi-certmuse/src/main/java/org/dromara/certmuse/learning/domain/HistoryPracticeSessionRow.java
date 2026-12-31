@@ -1,3 +1,4 @@
+// 已完成练习会话行。
 package org.dromara.certmuse.learning.domain;
 
 import java.time.OffsetDateTime;

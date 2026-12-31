@@ -1,3 +1,4 @@
+// 知识点导入校验任务执行器。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.shared.schema.VersionedJsonDocumentFactory;

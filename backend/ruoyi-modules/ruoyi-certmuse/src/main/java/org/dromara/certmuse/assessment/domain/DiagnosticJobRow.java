@@ -1,3 +1,4 @@
+// 首次诊断结果生成任务行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

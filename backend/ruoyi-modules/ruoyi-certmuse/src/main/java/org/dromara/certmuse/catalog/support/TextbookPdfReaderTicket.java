@@ -1,3 +1,4 @@
+// 教材 PDF 阅读票据（服务端保存）。
 package org.dromara.certmuse.catalog.support;
 
 import java.io.Serializable;

@@ -1,3 +1,4 @@
+// AI 回答附带的教材出处引用。
 package org.dromara.certmuse.ai.domain;
 
 import java.util.List;

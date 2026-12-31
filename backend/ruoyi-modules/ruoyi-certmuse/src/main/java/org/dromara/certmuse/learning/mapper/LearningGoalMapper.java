@@ -1,3 +1,4 @@
+// 学习目标数据库访问。
 package org.dromara.certmuse.learning.mapper;
 
 import java.time.LocalDate;

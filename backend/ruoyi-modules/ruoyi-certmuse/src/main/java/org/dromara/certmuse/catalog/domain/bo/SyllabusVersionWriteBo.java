@@ -1,3 +1,4 @@
+// 考纲版本写入参数。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import jakarta.validation.constraints.NotBlank;

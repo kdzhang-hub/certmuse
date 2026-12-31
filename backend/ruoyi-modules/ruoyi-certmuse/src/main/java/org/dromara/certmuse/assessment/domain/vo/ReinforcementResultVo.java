@@ -1,3 +1,4 @@
+// 强化练习轮次结果（含可否继续）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 学习画像接口（学员端）。
 package org.dromara.certmuse.profile.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

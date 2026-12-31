@@ -1,3 +1,4 @@
+// 管理端题集及修订生命周期接口。
 package org.dromara.certmuse.question.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

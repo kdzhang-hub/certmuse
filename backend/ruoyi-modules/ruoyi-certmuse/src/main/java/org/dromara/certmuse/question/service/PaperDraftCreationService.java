@@ -1,3 +1,4 @@
+// 试卷导入生成题集草稿的接口。
 package org.dromara.certmuse.question.service;
 
 import java.util.List;

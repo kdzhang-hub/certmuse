@@ -6,6 +6,7 @@ import cn.hutool.captcha.generator.MathGenerator;
 import cn.hutool.captcha.generator.RandomGenerator;
 import cn.hutool.core.util.IdUtil;
 import cn.hutool.core.util.RandomUtil;
+import jakarta.servlet.http.HttpServletResponse;
 import jakarta.validation.constraints.NotBlank;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -127,7 +128,8 @@ public class CaptchaController {
      * @return 验证码信息
      */
     @GetMapping("/auth/code")
-    public R<CaptchaVo> getCode() {
+    public R<CaptchaVo> getCode(HttpServletResponse response) {
+        response.setHeader("Cache-Control", "no-store");
         boolean captchaEnabled = captchaProperties.getEnable();
         if (!captchaEnabled) {
             return R.ok(new CaptchaVo(false, null, null));

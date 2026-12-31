@@ -1,3 +1,4 @@
+// 契约测试：题目 AI 答疑接口约束。
 package org.dromara.certmuse.assessment;
 
 import static org.assertj.core.api.Assertions.assertThat;

@@ -1,3 +1,4 @@
+// 考纲发布日期修改异常。
 package org.dromara.certmuse.catalog.support;
 
 import java.util.List;

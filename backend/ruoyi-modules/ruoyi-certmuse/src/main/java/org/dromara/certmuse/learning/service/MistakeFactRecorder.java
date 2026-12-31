@@ -1,3 +1,4 @@
+// 错题事实记录器。
 package org.dromara.certmuse.learning.service;
 
 /** Reusable error-fact writer for formal non-correction learning attempts. */

@@ -1,3 +1,4 @@
+// 单元测试：首次诊断业务边界场景。
 package org.dromara.certmuse.assessment.service.impl;
 
 import org.dromara.certmuse.assessment.domain.DiagnosticCountRow;

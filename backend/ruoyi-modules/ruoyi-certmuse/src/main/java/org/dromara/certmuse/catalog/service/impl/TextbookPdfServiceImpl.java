@@ -1,3 +1,4 @@
+// 教材 PDF 附件业务实现。
 package org.dromara.certmuse.catalog.service.impl;
 
 import cn.dev33.satoken.stp.StpUtil;

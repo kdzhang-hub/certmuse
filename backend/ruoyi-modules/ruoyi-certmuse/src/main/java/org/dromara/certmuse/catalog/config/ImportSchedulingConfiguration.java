@@ -1,3 +1,4 @@
+// 启用导入任务调度器的配置。
 package org.dromara.certmuse.catalog.config;
 
 import org.springframework.context.annotation.Bean;

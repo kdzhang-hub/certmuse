@@ -1,3 +1,4 @@
+// 多领域共享的 JSON 契约。
 package org.dromara.certmuse.shared.schema;
 
 /**

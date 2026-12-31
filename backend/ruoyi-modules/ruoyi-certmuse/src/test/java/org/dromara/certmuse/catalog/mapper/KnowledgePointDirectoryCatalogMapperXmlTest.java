@@ -1,3 +1,4 @@
+// 单元测试：知识点目录 Mapper XML。
 package org.dromara.certmuse.catalog.mapper;
 
 import static org.assertj.core.api.Assertions.assertThat;

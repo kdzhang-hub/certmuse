@@ -1,3 +1,4 @@
+// 错题订正会话摘要与答题卡。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.util.List;

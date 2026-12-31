@@ -1,3 +1,4 @@
+// 正式考试题目（不含答案）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 知识点练习设置页的知识树节点。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.math.BigDecimal;

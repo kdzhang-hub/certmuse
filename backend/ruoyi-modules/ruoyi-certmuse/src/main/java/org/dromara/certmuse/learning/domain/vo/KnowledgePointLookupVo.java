@@ -1,3 +1,4 @@
+// 知识点目录项。
 package org.dromara.certmuse.learning.domain.vo;
 
 /** One learner-visible knowledge-point directory label. */

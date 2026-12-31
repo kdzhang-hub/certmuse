@@ -1,3 +1,4 @@
+// 单元测试：教材 PDF 阅读异常处理。
 package org.dromara.certmuse.catalog.controller;
 
 import static org.assertj.core.api.Assertions.assertThat;

@@ -1,3 +1,4 @@
+// 单元测试：首次诊断请求参数绑定。
 package org.dromara.certmuse.assessment.controller;
 
 import org.dromara.certmuse.assessment.service.DiagnosticService;

@@ -1,3 +1,4 @@
+// 题目列表查询条件。
 package org.dromara.certmuse.question.domain.bo;
 
 import lombok.Data;

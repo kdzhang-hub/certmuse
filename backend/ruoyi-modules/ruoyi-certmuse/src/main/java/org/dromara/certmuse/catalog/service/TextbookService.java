@@ -1,3 +1,4 @@
+// 教材及内容块管理业务接口。
 package org.dromara.certmuse.catalog.service;
 
 import java.util.Collection;

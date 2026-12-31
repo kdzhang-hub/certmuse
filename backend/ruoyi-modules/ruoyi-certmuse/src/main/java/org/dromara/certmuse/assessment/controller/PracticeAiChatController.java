@@ -1,3 +1,4 @@
+// 题目 AI 答疑会话接口。
 package org.dromara.certmuse.assessment.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

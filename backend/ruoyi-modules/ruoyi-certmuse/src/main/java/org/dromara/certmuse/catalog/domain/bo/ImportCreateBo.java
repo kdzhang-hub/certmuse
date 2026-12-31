@@ -1,3 +1,4 @@
+// 内容导入的通用表单参数。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import lombok.Data;

@@ -1,3 +1,4 @@
+// 教材原版 PDF 附件业务接口。
 package org.dromara.certmuse.catalog.service;
 
 import java.util.List;

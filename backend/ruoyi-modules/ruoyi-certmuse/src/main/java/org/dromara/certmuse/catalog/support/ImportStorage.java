@@ -1,3 +1,4 @@
+// 导入文件的 OSS 存储适配。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.common.oss.factory.OssFactory;

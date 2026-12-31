@@ -1,3 +1,4 @@
+// 单元测试：教材管理分支覆盖。
 package org.dromara.certmuse.catalog.service;
 
 import cn.dev33.satoken.stp.StpUtil;

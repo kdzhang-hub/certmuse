@@ -1,3 +1,4 @@
+// 一次智能体执行的输入。
 package org.dromara.certmuse.ai.domain;
 
 import java.util.List;

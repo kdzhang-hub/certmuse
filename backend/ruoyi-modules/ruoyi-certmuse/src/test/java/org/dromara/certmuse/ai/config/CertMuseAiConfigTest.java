@@ -1,3 +1,4 @@
+// 单元测试：AI 线程池等资源配置。
 package org.dromara.certmuse.ai.config;
 
 import static org.assertj.core.api.Assertions.assertThat;

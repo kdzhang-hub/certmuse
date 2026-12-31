@@ -1,3 +1,4 @@
+// 暂停首次诊断的请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.Min;

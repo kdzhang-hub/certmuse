@@ -1,3 +1,4 @@
+// 单元测试：题目图片地址服务。
 package org.dromara.certmuse.question.service;
 
 import org.dromara.common.oss.client.OssClient;

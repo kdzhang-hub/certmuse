@@ -1,3 +1,4 @@
+// 学员知识点目录接口（U07）。
 package org.dromara.certmuse.learning.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

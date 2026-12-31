@@ -1,3 +1,4 @@
+// 带版本字段的 JSON 文档构造。
 package org.dromara.certmuse.shared.schema;
 
 import tools.jackson.databind.json.JsonMapper;

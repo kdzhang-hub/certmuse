@@ -1,3 +1,4 @@
+// 需退回草稿的已发布修订行。
 package org.dromara.certmuse.question.domain;
 
 import lombok.Data;

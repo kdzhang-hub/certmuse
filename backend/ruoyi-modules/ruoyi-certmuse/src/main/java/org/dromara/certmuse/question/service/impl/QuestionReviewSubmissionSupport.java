@@ -1,3 +1,4 @@
+// 题目提交审核的公共校验组件。
 package org.dromara.certmuse.question.service.impl;
 
 import cn.hutool.core.util.IdUtil;

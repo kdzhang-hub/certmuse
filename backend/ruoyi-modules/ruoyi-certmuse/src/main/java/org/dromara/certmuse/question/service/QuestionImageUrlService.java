@@ -1,3 +1,4 @@
+// 题目图片访问地址服务。
 package org.dromara.certmuse.question.service;
 
 import org.dromara.common.oss.factory.OssFactory;

@@ -1,3 +1,4 @@
+// 教材详情。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.OffsetDateTime;

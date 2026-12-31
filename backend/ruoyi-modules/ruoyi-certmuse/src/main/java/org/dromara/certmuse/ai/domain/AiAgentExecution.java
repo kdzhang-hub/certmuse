@@ -1,3 +1,4 @@
+// 一次智能体执行的结果：请求、运行标识与引用。
 package org.dromara.certmuse.ai.domain;
 
 import java.util.List;

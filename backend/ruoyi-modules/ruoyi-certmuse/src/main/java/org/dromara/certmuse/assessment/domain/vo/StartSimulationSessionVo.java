@@ -1,3 +1,4 @@
+// 开始模拟考试的返回（当前功能未开放）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.time.OffsetDateTime;

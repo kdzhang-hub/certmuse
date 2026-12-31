@@ -1,3 +1,4 @@
+// 知识导入人工对账差异集生成。
 package org.dromara.certmuse.catalog.service.impl;
 
 import cn.hutool.core.util.IdUtil;

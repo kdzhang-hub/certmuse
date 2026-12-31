@@ -1,3 +1,4 @@
+// 教材 JSONL 导入预检任务执行器。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.catalog.service.ImportProgressPublisher;

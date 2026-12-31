@@ -1,3 +1,4 @@
+// 首次学习目标业务接口。
 package org.dromara.certmuse.learning.service;
 
 import org.dromara.certmuse.learning.domain.bo.CreateLearningGoalBo;

@@ -1,3 +1,4 @@
+// 契约测试：历年真题公开与作答边界。
 package org.dromara.certmuse.assessment;
 
 import static org.assertj.core.api.Assertions.assertThat;

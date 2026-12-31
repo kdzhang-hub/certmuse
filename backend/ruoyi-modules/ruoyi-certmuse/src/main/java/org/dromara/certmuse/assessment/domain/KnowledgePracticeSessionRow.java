@@ -1,3 +1,4 @@
+// 进行中的知识点练习会话行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

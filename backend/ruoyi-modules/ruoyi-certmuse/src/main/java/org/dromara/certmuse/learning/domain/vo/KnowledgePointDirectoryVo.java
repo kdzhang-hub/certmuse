@@ -1,3 +1,4 @@
+// 学员当前目标的知识点目录。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.util.List;

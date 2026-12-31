@@ -1,3 +1,4 @@
+// 正式考试题目与草稿行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

@@ -1,3 +1,4 @@
+// 试卷导入批次行。
 package org.dromara.certmuse.catalog.domain;
 
 /** Paper-specific batch metadata and final collection references. */

@@ -1,3 +1,4 @@
+// OpenAI 兼容格式的向量化实现。
 package org.dromara.certmuse.ai.client;
 
 import java.net.URI;

@@ -1,3 +1,4 @@
+// 模拟考试设置页数据。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.time.OffsetDateTime;

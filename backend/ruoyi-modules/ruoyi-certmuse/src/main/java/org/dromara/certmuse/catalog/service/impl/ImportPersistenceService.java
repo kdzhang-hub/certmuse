@@ -1,3 +1,4 @@
+// 导入事务持久化服务。
 package org.dromara.certmuse.catalog.service.impl;
 
 import cn.hutool.core.util.IdUtil;

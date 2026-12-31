@@ -1,3 +1,4 @@
+// 迁移测试：生产对账相关迁移脚本。
 package org.dromara.certmuse.assessment;
 
 import static org.assertj.core.api.Assertions.assertThat;

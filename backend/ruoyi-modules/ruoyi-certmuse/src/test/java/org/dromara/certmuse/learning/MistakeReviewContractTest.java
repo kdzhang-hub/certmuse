@@ -1,3 +1,4 @@
+// 契约测试：错题订正路由、权限与锁约束。
 package org.dromara.certmuse.learning;
 
 import static org.assertj.core.api.Assertions.assertThat;

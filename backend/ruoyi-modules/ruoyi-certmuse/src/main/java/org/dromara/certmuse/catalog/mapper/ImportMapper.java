@@ -1,3 +1,4 @@
+// 内容导入的数据库访问。
 package org.dromara.certmuse.catalog.mapper;
 
 import cn.hutool.core.util.IdUtil;

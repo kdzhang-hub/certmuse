@@ -1,3 +1,4 @@
+// 题集题目明细行。
 package org.dromara.certmuse.question.domain;
 
 import lombok.Data;

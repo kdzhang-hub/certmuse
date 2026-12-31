@@ -1,3 +1,4 @@
+// 正式考试成绩判定阈值规则。
 package org.dromara.certmuse.assessment.service;
 
 import java.math.BigDecimal;

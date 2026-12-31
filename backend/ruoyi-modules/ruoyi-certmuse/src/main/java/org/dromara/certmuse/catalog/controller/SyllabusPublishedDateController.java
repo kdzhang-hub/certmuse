@@ -1,3 +1,4 @@
+// 考纲发布日期修改接口。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

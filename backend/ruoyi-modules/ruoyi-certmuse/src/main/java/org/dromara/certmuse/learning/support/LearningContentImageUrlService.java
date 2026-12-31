@@ -1,3 +1,4 @@
+// 学习内容图片临时地址解析。
 package org.dromara.certmuse.learning.support;
 
 import java.time.Duration;

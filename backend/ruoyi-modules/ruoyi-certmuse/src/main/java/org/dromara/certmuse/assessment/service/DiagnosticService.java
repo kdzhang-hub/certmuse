@@ -1,3 +1,4 @@
+// 学员首次诊断生命周期业务接口。
 package org.dromara.certmuse.assessment.service;
 
 import org.dromara.certmuse.assessment.domain.bo.DiagnosticDraftBo;

@@ -1,3 +1,4 @@
+// 教材 JSONL 校验与知识点映射校验。
 package org.dromara.certmuse.catalog.validation;
 
 import org.dromara.certmuse.catalog.domain.TextbookKnowledgePointLookup;

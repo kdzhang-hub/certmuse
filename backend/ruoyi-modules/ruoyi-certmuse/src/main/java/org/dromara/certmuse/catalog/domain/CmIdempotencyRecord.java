@@ -1,3 +1,4 @@
+// 幂等记录投影。
 package org.dromara.certmuse.catalog.domain;
 
 /**

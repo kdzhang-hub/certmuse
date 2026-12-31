@@ -1,3 +1,4 @@
+// 已发布模拟试卷汇总行。
 package org.dromara.certmuse.assessment.domain;
 
 import java.math.BigDecimal;

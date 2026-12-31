@@ -1,3 +1,4 @@
+// 迁移测试：资格版本表迁移。
 package org.dromara.certmuse.catalog;
 
 import static org.assertj.core.api.Assertions.assertThat;

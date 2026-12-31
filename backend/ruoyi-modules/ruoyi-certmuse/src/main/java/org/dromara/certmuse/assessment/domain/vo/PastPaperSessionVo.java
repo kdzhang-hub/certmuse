@@ -1,3 +1,4 @@
+// 真题练习/考试会话答题卡状态。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.time.OffsetDateTime;

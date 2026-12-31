@@ -1,3 +1,4 @@
+// 历史作答记录行。
 package org.dromara.certmuse.learning.domain;
 
 import java.math.BigDecimal;

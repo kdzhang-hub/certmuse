@@ -1,3 +1,4 @@
+// 契约测试：AI 评分任务租约恢复 SQL。
 package org.dromara.certmuse.assessment.support;
 
 import static org.assertj.core.api.Assertions.assertThat;

@@ -1,3 +1,4 @@
+// 单元测试：学习画像查询实现。
 package org.dromara.certmuse.profile.service.impl;
 
 import static org.assertj.core.api.Assertions.assertThat;

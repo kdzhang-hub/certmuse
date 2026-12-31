@@ -1,3 +1,4 @@
+// 导入批次的导入人选项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 /**

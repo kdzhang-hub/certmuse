@@ -1,3 +1,4 @@
+// 单元测试：知识点目录接口。
 package org.dromara.certmuse.learning.controller;
 
 import static org.assertj.core.api.Assertions.assertThat;

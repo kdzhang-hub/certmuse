@@ -1,3 +1,4 @@
+// 真题考试创建时的当前目标行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

@@ -1,3 +1,4 @@
+// 单个知识点的掌握度数据。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.math.BigDecimal;

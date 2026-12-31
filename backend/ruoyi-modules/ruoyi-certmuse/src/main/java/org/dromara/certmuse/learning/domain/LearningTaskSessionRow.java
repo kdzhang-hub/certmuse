@@ -1,3 +1,4 @@
+// 每日任务会话行。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

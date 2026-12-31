@@ -1,3 +1,4 @@
+// 已发布真题试卷行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

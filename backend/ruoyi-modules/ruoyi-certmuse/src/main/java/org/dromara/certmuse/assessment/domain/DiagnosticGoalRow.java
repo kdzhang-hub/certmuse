@@ -1,3 +1,4 @@
+// 首次诊断使用的当前学习目标行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

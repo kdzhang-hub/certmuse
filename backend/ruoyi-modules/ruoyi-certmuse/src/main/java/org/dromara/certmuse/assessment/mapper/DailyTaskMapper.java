@@ -1,3 +1,4 @@
+// 每日任务的数据库访问。
 package org.dromara.certmuse.assessment.mapper;
 
 import java.util.List;

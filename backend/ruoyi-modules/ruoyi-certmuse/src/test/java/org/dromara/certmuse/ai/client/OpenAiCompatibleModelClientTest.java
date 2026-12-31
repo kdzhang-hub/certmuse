@@ -1,3 +1,4 @@
+// 单元测试：OpenAI 兼容流式模型客户端。
 package org.dromara.certmuse.ai.client;
 
 import static org.assertj.core.api.Assertions.assertThat;

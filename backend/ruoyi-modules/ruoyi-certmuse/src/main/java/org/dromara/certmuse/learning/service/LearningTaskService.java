@@ -1,3 +1,4 @@
+// 任务池业务接口。
 package org.dromara.certmuse.learning.service;
 
 import java.time.LocalDate;

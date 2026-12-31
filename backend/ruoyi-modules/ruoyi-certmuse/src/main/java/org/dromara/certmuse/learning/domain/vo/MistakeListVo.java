@@ -1,3 +1,4 @@
+// 错题列表项。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.util.List;

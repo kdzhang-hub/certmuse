@@ -1,3 +1,4 @@
+// 知识树查询与删除业务接口。
 package org.dromara.certmuse.catalog.service;
 
 import org.dromara.certmuse.catalog.domain.bo.SyllabusPublishedDateUpdateBo;

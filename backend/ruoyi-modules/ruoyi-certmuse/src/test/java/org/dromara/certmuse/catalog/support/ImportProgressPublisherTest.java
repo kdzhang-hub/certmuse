@@ -1,3 +1,4 @@
+// 单元测试：导入进度推送。
 package org.dromara.certmuse.catalog.support;
 
 import io.micrometer.core.instrument.simple.SimpleMeterRegistry;

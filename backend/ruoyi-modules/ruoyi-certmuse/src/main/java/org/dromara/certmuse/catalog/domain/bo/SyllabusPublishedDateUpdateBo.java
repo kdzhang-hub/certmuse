@@ -1,3 +1,4 @@
+// 考纲发布日期修改请求。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import jakarta.validation.constraints.NotNull;

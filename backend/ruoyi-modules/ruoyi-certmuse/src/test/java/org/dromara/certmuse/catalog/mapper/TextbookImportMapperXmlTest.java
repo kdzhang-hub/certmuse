@@ -1,3 +1,4 @@
+// 单元测试：教材导入 Mapper XML。
 package org.dromara.certmuse.catalog.mapper;
 
 import org.apache.ibatis.builder.xml.XMLMapperBuilder;

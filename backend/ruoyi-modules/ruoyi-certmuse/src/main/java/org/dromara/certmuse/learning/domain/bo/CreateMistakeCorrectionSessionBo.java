@@ -1,3 +1,4 @@
+// 创建错题订正会话的请求参数。
 package org.dromara.certmuse.learning.domain.bo;
 
 import jakarta.validation.constraints.NotEmpty;

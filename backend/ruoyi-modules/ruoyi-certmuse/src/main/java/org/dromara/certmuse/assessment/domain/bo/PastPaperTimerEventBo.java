@@ -1,3 +1,4 @@
+// 真题页面可见性信号请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.NotBlank;

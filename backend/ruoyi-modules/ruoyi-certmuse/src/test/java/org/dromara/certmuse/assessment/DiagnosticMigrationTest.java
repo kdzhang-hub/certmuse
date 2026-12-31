@@ -1,3 +1,4 @@
+// 迁移测试：首次诊断数据库迁移脚本。
 package org.dromara.certmuse.assessment;
 
 import org.junit.jupiter.api.Test;

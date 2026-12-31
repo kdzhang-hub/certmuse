@@ -1,3 +1,4 @@
+// 新建题集或保存草稿的请求。
 package org.dromara.certmuse.question.domain.bo;
 
 import jakarta.validation.Valid;

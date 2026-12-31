@@ -1,3 +1,4 @@
+// 导入异常统一转换为版本化错误响应。
 package org.dromara.certmuse.catalog.controller;
 
 import java.util.List;

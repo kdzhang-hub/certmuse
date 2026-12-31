@@ -1,3 +1,4 @@
+// 真题开考的请求体（修订与目标乐观锁）。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.NotBlank;

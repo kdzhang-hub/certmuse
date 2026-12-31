@@ -1,3 +1,4 @@
+// 资格版本接口异常统一处理。
 package org.dromara.certmuse.catalog.controller;
 
 import java.util.List;

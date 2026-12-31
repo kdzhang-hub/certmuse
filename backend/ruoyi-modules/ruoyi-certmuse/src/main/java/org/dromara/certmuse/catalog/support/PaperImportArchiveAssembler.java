@@ -1,3 +1,4 @@
+// 将试卷目录 ZIP 合并为标准题目 ZIP。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.catalog.domain.vo.ImportFieldErrorVo;

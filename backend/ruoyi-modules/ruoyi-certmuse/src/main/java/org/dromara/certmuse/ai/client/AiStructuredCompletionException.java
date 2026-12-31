@@ -1,3 +1,4 @@
+// 模型结构化输出失败异常。
 package org.dromara.certmuse.ai.client;
 
 /** Safe provider failure surfaced to durable grading workers. */

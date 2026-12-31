@@ -1,3 +1,4 @@
+// 教材导入预览整体返回。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import org.dromara.common.core.domain.PageResult;

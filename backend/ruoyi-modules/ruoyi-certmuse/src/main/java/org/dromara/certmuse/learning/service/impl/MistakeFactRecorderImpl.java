@@ -1,3 +1,4 @@
+// 错题事实记录实现（按题去重）。
 package org.dromara.certmuse.learning.service.impl;
 
 import cn.hutool.core.util.IdUtil;

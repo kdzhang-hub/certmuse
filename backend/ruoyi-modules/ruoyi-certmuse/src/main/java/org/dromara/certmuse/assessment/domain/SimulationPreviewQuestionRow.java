@@ -1,3 +1,4 @@
+// 模拟试卷题干预览行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

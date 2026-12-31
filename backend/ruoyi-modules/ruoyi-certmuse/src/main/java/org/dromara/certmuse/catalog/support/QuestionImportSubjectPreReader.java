@@ -1,3 +1,4 @@
+// 批量创建前预读每题所属科目。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.catalog.domain.vo.DerivedQuestionSubjectVo;

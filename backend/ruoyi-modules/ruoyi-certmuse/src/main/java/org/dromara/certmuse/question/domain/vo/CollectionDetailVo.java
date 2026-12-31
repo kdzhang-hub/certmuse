@@ -1,3 +1,4 @@
+// 题集详情及修订历史。
 package org.dromara.certmuse.question.domain.vo;
 
 import java.time.OffsetDateTime;

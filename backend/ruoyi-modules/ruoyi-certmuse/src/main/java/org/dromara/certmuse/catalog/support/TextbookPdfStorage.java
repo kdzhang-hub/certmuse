@@ -1,3 +1,4 @@
+// 教材 PDF 的 OSS 私有存储适配。
 package org.dromara.certmuse.catalog.support;
 
 import java.io.InputStream;

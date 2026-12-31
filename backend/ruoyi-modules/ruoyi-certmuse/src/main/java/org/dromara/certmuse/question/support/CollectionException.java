@@ -1,3 +1,4 @@
+// 题集业务异常。
 package org.dromara.certmuse.question.support;
 
 import lombok.Getter;

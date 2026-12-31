@@ -1,3 +1,4 @@
+// 单元测试：JSON 契约版本兼容性。
 package org.dromara.certmuse.shared.schema;
 
 import org.dromara.certmuse.assessment.support.AssessmentJsonSchema;

@@ -1,3 +1,4 @@
+// 首次诊断题目及作答行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

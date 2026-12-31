@@ -1,3 +1,4 @@
+// OpenAI 兼容格式的流式对话模型实现。
 package org.dromara.certmuse.ai.client;
 
 import java.io.BufferedReader;

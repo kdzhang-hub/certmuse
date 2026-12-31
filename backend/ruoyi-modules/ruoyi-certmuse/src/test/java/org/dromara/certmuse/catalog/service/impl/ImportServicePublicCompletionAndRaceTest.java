@@ -1,3 +1,4 @@
+// 单元测试：导入完成、恢复与幂等场景。
 package org.dromara.certmuse.catalog.service.impl;
 
 import org.dromara.certmuse.catalog.domain.CmIdempotencyRecord;

@@ -1,3 +1,4 @@
+// 知识树节点。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.OffsetDateTime;

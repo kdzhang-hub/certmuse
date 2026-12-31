@@ -1,3 +1,4 @@
+// 单元测试：导入 JSON 文档构造。
 package org.dromara.certmuse.catalog.support;
 
 import org.junit.jupiter.api.Tag;

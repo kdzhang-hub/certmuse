@@ -1,3 +1,4 @@
+// 修改题集名称的请求。
 package org.dromara.certmuse.question.domain.bo;
 
 import jakarta.validation.constraints.NotBlank;

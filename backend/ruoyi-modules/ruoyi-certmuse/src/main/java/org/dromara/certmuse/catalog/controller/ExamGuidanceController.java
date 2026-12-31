@@ -1,3 +1,4 @@
+// 管理端考试指引接口（U16）。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

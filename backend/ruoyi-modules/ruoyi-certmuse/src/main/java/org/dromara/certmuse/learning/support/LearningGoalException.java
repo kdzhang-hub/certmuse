@@ -1,3 +1,4 @@
+// 学习目标业务异常。
 package org.dromara.certmuse.learning.support;
 
 import java.util.List;

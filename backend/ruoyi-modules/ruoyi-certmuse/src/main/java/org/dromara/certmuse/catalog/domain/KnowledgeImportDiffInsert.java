@@ -1,3 +1,4 @@
+// 知识导入差异写入命令。
 package org.dromara.certmuse.catalog.domain;
 
 import java.math.BigDecimal;

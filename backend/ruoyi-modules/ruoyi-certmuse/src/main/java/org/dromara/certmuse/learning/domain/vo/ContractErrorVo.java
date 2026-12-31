@@ -1,3 +1,4 @@
+// 学习目标接口错误响应。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.util.List;

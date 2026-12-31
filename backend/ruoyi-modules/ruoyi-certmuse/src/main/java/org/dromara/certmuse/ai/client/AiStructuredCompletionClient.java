@@ -1,3 +1,4 @@
+// 大模型结构化输出客户端：单次 JSON 补全。
 package org.dromara.certmuse.ai.client;
 
 import org.dromara.certmuse.ai.domain.AiModelRequest;

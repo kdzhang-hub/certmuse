@@ -1,3 +1,4 @@
+// 单元测试：各领域异常兼容性。
 package org.dromara.certmuse.shared.web;
 
 import static org.assertj.core.api.Assertions.assertThat;

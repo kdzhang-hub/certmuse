@@ -1,3 +1,4 @@
+// 教材 PDF 业务异常。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.shared.web.CertMuseApiException;

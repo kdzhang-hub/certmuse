@@ -1,3 +1,4 @@
+// 导入上下文选项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.util.List;

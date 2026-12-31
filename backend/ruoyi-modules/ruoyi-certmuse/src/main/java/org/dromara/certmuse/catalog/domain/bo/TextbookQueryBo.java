@@ -1,3 +1,4 @@
+// 教材列表查询条件。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import java.time.OffsetDateTime;

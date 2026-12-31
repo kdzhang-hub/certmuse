@@ -1,3 +1,4 @@
+// 模拟试卷题干预览返回。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

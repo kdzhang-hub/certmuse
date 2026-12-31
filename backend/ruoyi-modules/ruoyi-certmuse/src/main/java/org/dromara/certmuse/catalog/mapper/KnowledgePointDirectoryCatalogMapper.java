@@ -1,3 +1,4 @@
+// 学员知识点目录只读查询 Mapper。
 package org.dromara.certmuse.catalog.mapper;
 
 import java.util.List;

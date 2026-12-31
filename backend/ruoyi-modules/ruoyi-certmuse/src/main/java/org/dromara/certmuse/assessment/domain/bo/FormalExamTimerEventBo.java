@@ -1,3 +1,4 @@
+// 正式考试计时事件请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.NotBlank;

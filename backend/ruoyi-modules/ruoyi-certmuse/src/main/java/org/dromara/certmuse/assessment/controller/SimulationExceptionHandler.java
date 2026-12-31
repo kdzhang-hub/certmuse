@@ -1,3 +1,4 @@
+// 模拟考试异常统一处理。
 package org.dromara.certmuse.assessment.controller;
 
 import java.util.List;

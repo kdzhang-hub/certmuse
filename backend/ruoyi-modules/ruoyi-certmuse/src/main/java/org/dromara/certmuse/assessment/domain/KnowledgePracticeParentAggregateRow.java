@@ -1,3 +1,4 @@
+// 父级知识点掌握度汇总行。
 package org.dromara.certmuse.assessment.domain;
 
 import java.math.BigDecimal;

@@ -1,3 +1,4 @@
+// 任务冻结的题目行。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

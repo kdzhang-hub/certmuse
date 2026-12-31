@@ -1,3 +1,4 @@
+// 单元测试：题目 ZIP 科目预读校验。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.catalog.domain.vo.ExamSubjectOptionVo;

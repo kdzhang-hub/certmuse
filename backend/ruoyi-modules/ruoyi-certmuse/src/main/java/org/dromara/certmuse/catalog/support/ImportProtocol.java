@@ -1,3 +1,4 @@
+// 导入协议常量（动作、任务、版本号）。
 package org.dromara.certmuse.catalog.support;
 
 /** Shared import action, task and wire-version identifiers. */

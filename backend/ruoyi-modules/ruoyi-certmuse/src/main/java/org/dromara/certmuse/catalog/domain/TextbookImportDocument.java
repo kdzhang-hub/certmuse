@@ -1,3 +1,4 @@
+// 教材导入文档投影。
 package org.dromara.certmuse.catalog.domain;
 
 /** Textbook document projection used by import workflows. */

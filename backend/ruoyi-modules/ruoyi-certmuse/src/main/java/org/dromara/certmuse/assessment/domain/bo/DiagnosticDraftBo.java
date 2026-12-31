@@ -1,3 +1,4 @@
+// 保存首次诊断草稿的请求体（答案+乐观锁版本）。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.Min;

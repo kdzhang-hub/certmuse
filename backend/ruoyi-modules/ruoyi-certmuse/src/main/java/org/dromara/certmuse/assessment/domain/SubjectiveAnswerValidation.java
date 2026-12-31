@@ -1,3 +1,4 @@
+// 主观题作答格式校验结果。
 package org.dromara.certmuse.assessment.domain;
 
 /** Internal result of subjective-answer format validation. */

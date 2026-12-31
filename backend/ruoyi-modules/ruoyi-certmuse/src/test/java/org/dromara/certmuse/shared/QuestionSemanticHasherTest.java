@@ -1,3 +1,4 @@
+// 单元测试：题目语义指纹计算。
 package org.dromara.certmuse.shared;
 
 import org.junit.jupiter.api.Test;

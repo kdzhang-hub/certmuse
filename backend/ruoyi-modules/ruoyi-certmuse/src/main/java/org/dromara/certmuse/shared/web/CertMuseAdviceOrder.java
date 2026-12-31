@@ -1,3 +1,4 @@
+// 全局异常处理器的优先级。
 package org.dromara.certmuse.shared.web;
 
 import org.springframework.core.Ordered;

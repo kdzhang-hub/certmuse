@@ -1,3 +1,4 @@
+// 知识导入差异展示项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.math.BigDecimal;

@@ -1,3 +1,4 @@
+// 首次诊断的数据库访问（含行锁与统计投影）。
 package org.dromara.certmuse.assessment.mapper;
 
 import org.apache.ibatis.annotations.Param;
@@ -55,6 +56,7 @@ public interface DiagnosticMapper {
     void failJob(@Param("id") long id, @Param("error") String error);
     List<DiagnosticItemRow> selectSubmittedItems(long sessionId);
     List<DiagnosticLeafRow> selectLeafCatalog(long sessionId);
+    List<DiagnosticLeafRow> selectLeafLabels(@Param("ids") List<Long> ids);
     void scoreAnswer(@Param("answerId") long answerId, @Param("score") java.math.BigDecimal score,
                      @Param("max") java.math.BigDecimal max, @Param("rate") java.math.BigDecimal rate);
     void scoreSubjectiveAnswer(@Param("answerId") long answerId, @Param("score") java.math.BigDecimal score,

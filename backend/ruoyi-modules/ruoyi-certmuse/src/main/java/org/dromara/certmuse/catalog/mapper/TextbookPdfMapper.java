@@ -1,3 +1,4 @@
+// 教材 PDF 数据库访问。
 package org.dromara.certmuse.catalog.mapper;
 
 import java.util.List;

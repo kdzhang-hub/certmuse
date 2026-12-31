@@ -1,3 +1,4 @@
+// 模拟考试作答请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import java.util.List;

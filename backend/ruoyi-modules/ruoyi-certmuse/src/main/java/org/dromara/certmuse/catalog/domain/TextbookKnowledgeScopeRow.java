@@ -1,3 +1,4 @@
+// 知识点对应的考纲与科目范围行。
 package org.dromara.certmuse.catalog.domain;
 
 import lombok.Data;

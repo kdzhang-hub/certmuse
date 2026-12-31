@@ -1,0 +1,12 @@
+知沐 CertMuse · 课程验收
+张凯迪 24211880218
+
+1. 打开 CertMuse最终代码 文件夹（建议放在较短的路径，例如 D:\CertMuse最终代码），先看 README.md。安装并启动 Docker Desktop，使用 Linux 容器。
+2. 双击 start.bat。首次构建需要联网，服务就绪后打开 http://localhost:3000/。
+3. 管理端 http://localhost:3000/login    用户名 admin
+   学员端 http://localhost:3000/learning 用户名 coursestudent
+   两个密码均为 CertMuse2026!。如页面显示验证码，照图输入。
+4. 学员端选择“Web 应用开发课程演示”，设置学习目标，再进入首次诊断。
+   空数据库首次启动会初始化账号及 10 道课程题。已有数据库沿用原账号和进度。
+5. 源码目录：front（前端）、backend（后端）、test（测试）；docker 为启动配置。
+   同级的《24211880218张凯迪-Web应用开发全流程演示.mp4》是全流程静音录屏。代码入口、完整验收和故障排查见 README.md。

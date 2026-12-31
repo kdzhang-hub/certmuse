@@ -1,3 +1,4 @@
+// 正式考试计时租约行。
 package org.dromara.certmuse.assessment.domain;
 
 import java.time.OffsetDateTime;

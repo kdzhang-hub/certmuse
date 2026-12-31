@@ -1,3 +1,4 @@
+// 考试指引业务实现。
 package org.dromara.certmuse.catalog.service.impl;
 
 import cn.hutool.core.util.IdUtil;

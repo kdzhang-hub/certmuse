@@ -1,3 +1,4 @@
+// 教材 PDF 附件接口异常处理。
 package org.dromara.certmuse.catalog.controller;
 
 import org.dromara.certmuse.catalog.support.TextbookPdfException;

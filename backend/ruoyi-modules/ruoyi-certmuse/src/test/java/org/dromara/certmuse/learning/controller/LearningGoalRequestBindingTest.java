@@ -1,3 +1,4 @@
+// 单元测试：学习目标请求绑定。
 package org.dromara.certmuse.learning.controller;
 
 import org.dromara.certmuse.learning.domain.bo.CreateLearningGoalBo;

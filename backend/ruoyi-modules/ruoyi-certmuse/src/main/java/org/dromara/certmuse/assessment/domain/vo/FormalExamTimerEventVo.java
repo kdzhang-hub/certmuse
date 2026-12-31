@@ -1,3 +1,4 @@
+// 正式考试计时事件确认。
 package org.dromara.certmuse.assessment.domain.vo;
 
 /** Acknowledged formal-exam timing event. */

@@ -1,3 +1,4 @@
+// 创建或恢复的强化练习轮次。
 package org.dromara.certmuse.assessment.domain.vo;
 
 /** Created or restored reinforcement round. */

@@ -1,3 +1,4 @@
+// 单元测试：知识点 JSONL 校验器。
 package org.dromara.certmuse.catalog.validation;
 
 import org.junit.jupiter.api.Tag;

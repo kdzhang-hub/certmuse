@@ -1,3 +1,4 @@
+// 单元测试：学习画像 Mapper XML。
 package org.dromara.certmuse.profile.mapper;
 
 import static org.assertj.core.api.Assertions.assertThat;

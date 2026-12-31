@@ -1,3 +1,4 @@
+// 单元测试：JSON 契约字段字面量守卫。
 package org.dromara.certmuse.shared.schema;
 
 import org.junit.jupiter.api.Tag;

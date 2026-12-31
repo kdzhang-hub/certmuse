@@ -1,3 +1,4 @@
+// AI 模型流线程池、SSE 心跳等资源配置。
 package org.dromara.certmuse.ai.config;
 
 import java.net.http.HttpClient;

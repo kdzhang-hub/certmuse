@@ -1,3 +1,4 @@
+// 错题订正会话行。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

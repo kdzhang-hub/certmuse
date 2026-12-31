@@ -1,3 +1,4 @@
+// 公开真题列表项。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

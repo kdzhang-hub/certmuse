@@ -1,3 +1,4 @@
+// 单元测试：本地启动脚本校验。
 package org.dromara.certmuse;
 
 import static org.assertj.core.api.Assertions.assertThat;
@@ -14,6 +15,9 @@ class LocalStartupScriptTest {
         Path backend = Path.of(System.getProperty("user.dir")).resolve("..").resolve("..").normalize();
         Path projectRoot = backend.resolve("..").normalize();
         String startScript = Files.readString(projectRoot.resolve("start.bat"));
+        String revisionScript = Files.readString(projectRoot.resolve(
+            Path.of("tools", "ops", "get-local-source-revision.ps1")
+        ));
         String verificationScript = Files.readString(projectRoot.resolve(
             Path.of("tools", "ops", "verify-local-startup.ps1")
         ));
@@ -29,8 +33,6 @@ class LocalStartupScriptTest {
 
         assertThat(startScript)
             .doesNotContain("docker compose stop backend frontend")
-            .contains("git fetch origin develop")
-            .contains("HEAD..origin/develop")
             .contains("get-local-source-revision.ps1")
             .contains("docker compose build --pull backend frontend")
             .doesNotContain("--no-cache")
@@ -39,6 +41,8 @@ class LocalStartupScriptTest {
             .contains("verify-local-startup.ps1")
             .contains("-SourceRevision \"%SOURCE_REVISION%\"")
             .contains("-OpenBrowser");
+        assertThat(revisionScript)
+            .contains("Get-ChildItem", "SHA256", "start.bat");
         assertThat(verificationScript)
             .contains("Assert-ServiceUsesLatestImage 'backend'")
             .contains("Assert-ServiceUsesLatestImage 'frontend'")

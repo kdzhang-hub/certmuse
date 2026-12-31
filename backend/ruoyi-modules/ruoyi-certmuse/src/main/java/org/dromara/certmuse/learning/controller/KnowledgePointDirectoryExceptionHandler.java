@@ -1,3 +1,4 @@
+// 知识点目录异常统一处理。
 package org.dromara.certmuse.learning.controller;
 
 import java.util.List;

@@ -1,3 +1,0 @@
-# Keep this directory, but never commit archived reference materials.
-*
-!.gitignore

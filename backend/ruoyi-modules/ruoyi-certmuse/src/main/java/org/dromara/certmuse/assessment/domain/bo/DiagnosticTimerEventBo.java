@@ -1,3 +1,4 @@
+// 前端页面可见性事件（用于服务端计时）。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.Min;

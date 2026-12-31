@@ -1,3 +1,4 @@
+// 单元测试：学习目标 Mapper XML。
 package org.dromara.certmuse.learning.mapper;
 
 import static org.assertj.core.api.Assertions.assertThat;

@@ -1,3 +1,4 @@
+// 学员初始流程状态。
 package org.dromara.certmuse.learning.domain.vo;
 
 import lombok.Data;

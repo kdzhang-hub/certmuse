@@ -1,3 +1,4 @@
+// 题目 ZIP 导入执行器（校验→传图→落库）。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.shared.schema.VersionedJsonDocumentFactory;

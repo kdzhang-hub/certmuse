@@ -1,3 +1,4 @@
+// 单元测试：教材导入预检分支。
 package org.dromara.certmuse.catalog.support;
 
 import static org.assertj.core.api.Assertions.assertThat;

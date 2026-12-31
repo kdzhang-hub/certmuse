@@ -1,3 +1,4 @@
+// 导入时可选的考试科目。
 package org.dromara.certmuse.catalog.domain.vo;
 
 /**

@@ -1,3 +1,4 @@
+// 单元测试：导入 JSON 序列化配置。
 package org.dromara.certmuse.catalog.config;
 
 import org.junit.jupiter.api.Tag;

@@ -1,3 +1,4 @@
+// 题集写操作结果。
 package org.dromara.certmuse.question.domain.vo;
 
 /**

@@ -1,3 +1,4 @@
+// 管理端题集分页查询条件。
 package org.dromara.certmuse.question.domain.bo;
 
 import lombok.Data;

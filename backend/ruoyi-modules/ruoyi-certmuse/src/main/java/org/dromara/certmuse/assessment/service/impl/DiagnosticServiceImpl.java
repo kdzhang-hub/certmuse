@@ -1,3 +1,4 @@
+// 首次诊断业务实现（事务）。
 package org.dromara.certmuse.assessment.service.impl;
 
 import cn.hutool.core.util.IdUtil;

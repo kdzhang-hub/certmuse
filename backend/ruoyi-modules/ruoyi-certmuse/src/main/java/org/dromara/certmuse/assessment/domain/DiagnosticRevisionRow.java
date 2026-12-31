@@ -1,3 +1,4 @@
+// 可用诊断题集修订行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

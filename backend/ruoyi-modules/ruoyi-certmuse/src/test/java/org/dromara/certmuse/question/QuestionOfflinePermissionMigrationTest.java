@@ -1,3 +1,4 @@
+// 迁移测试：题目下线权限迁移。
 package org.dromara.certmuse.question;
 
 import static org.assertj.core.api.Assertions.assertThat;

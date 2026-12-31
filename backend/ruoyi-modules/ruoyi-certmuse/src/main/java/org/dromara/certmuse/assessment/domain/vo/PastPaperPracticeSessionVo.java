@@ -1,3 +1,4 @@
+// 真题练习会话答题卡状态。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

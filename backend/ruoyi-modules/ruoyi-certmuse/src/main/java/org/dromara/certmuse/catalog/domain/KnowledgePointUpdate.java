@@ -1,3 +1,4 @@
+// 知识树增量导入时的知识点更新。
 package org.dromara.certmuse.catalog.domain;
 
 /** Existing knowledge point values applied during an incremental tree import. */

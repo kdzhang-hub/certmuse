@@ -1,3 +1,4 @@
+// 单元测试：全局异常处理路由。
 package org.dromara.certmuse.shared.web;
 
 import java.util.List;

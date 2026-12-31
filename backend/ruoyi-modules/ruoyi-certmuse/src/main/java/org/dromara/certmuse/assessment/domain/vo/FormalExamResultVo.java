@@ -1,3 +1,4 @@
+// 正式考试成绩与逐题解析。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

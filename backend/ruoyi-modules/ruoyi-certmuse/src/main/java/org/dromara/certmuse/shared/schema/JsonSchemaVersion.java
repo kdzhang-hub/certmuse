@@ -1,3 +1,4 @@
+// JSON 契约版本标识。
 package org.dromara.certmuse.shared.schema;
 
 /**

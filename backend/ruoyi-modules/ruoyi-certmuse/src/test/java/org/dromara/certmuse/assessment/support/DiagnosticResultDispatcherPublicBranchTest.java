@@ -1,3 +1,4 @@
+// 单元测试：诊断结果异步处理分支覆盖。
 package org.dromara.certmuse.assessment.support;
 
 import org.dromara.certmuse.assessment.domain.DiagnosticItemRow;
@@ -78,6 +79,7 @@ class DiagnosticResultDispatcherPublicBranchTest {
             eq(new BigDecimal("6")), subjectScores.capture(), summary.capture());
 
         JsonNode subjects = jsonMapper.readTree(subjectScores.getValue());
+        assertThat(subjects.path("totalQuestions").asInt()).isEqualTo(3);
         assertThat(subjects.path("correctCount").asInt()).isEqualTo(1);
         assertThat(subjects.path("unansweredCount").asInt()).isEqualTo(1);
         assertThat(subjects.path("subjects").size()).isEqualTo(2);

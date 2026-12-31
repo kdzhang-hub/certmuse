@@ -1,3 +1,4 @@
+// 单元测试：考纲发布日期异常处理。
 package org.dromara.certmuse.catalog.controller;
 
 import org.dromara.certmuse.catalog.domain.bo.SyllabusPublishedDateUpdateBo;

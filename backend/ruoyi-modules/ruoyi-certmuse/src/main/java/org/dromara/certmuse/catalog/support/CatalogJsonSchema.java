@@ -1,3 +1,4 @@
+// 目录领域 JSON 契约版本定义。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.shared.schema.JsonSchemaVersion;

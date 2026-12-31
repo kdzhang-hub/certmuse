@@ -1,3 +1,4 @@
+// 异步任务记录投影。
 package org.dromara.certmuse.catalog.domain;
 
 /**

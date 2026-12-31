@@ -1,3 +1,4 @@
+// 单元测试：首次诊断画像计算边界。
 package org.dromara.certmuse.assessment.support;
 
 import org.junit.jupiter.api.Tag;

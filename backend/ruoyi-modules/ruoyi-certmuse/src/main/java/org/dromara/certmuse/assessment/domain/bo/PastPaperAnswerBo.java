@@ -1,3 +1,4 @@
+// 真题作答（选择/主观/草稿）的请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.Valid;

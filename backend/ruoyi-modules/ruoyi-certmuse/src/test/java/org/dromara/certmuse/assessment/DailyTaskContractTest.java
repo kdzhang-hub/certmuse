@@ -1,3 +1,4 @@
+// 契约测试：每日任务接口静态约束。
 package org.dromara.certmuse.assessment;
 
 import static org.assertj.core.api.Assertions.assertThat;

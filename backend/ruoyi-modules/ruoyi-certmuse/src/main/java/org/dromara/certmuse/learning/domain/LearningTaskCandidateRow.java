@@ -1,3 +1,4 @@
+// 任务候选知识点行（含排序）。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

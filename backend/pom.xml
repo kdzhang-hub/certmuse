@@ -9,7 +9,7 @@
     <version>${revision}</version>
 
     <name>RuoYi-Vue-Plus</name>
-    <url>https://gitee.com/dromara/RuoYi-Vue-Plus</url>
+    <url>https://plus-doc.dromara.org</url>
     <description>Dromara RuoYi-Vue-Plus后台管理系统</description>
 
     <properties>

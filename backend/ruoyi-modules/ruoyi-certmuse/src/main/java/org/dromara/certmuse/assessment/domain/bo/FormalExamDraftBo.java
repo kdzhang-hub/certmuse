@@ -1,3 +1,4 @@
+// 正式考试保存草稿的请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.Valid;

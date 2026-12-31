@@ -1,3 +1,4 @@
+// 公开教材 PDF 元数据项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.OffsetDateTime;

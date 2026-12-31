@@ -1,3 +1,4 @@
+// 模拟考试接口：设置、列表、说明与开考。
 package org.dromara.certmuse.assessment.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

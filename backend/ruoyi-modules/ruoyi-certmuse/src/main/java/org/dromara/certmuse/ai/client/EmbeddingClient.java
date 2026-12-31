@@ -1,3 +1,4 @@
+// 文本向量化接口：为教材内容或检索词生成向量。
 package org.dromara.certmuse.ai.client;
 
 import java.util.List;

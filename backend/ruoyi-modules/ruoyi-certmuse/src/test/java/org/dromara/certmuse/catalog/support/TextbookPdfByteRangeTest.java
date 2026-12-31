@@ -1,3 +1,4 @@
+// 单元测试：PDF 字节区间解析。
 package org.dromara.certmuse.catalog.support;
 
 import static org.assertj.core.api.Assertions.assertThat;

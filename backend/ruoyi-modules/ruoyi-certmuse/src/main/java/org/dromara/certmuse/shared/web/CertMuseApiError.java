@@ -1,3 +1,4 @@
+// 通用接口错误响应体。
 package org.dromara.certmuse.shared.web;
 
 import java.util.List;

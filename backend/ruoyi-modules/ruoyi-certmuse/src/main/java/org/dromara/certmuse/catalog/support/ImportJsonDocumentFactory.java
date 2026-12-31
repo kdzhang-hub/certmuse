@@ -1,3 +1,4 @@
+// 导入 JSON 文档构造工具。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.shared.schema.JsonSchemaVersion;

@@ -1,3 +1,4 @@
+// 通用业务异常基类。
 package org.dromara.certmuse.shared.web;
 
 import java.util.List;

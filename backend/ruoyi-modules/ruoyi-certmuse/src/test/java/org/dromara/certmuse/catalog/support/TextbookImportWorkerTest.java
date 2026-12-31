@@ -1,3 +1,4 @@
+// 单元测试：教材导入预检执行器。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.catalog.service.ImportProgressPublisher;

@@ -1,3 +1,4 @@
+// 考纲概览（含最近导入）。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.LocalDate;

@@ -1,3 +1,4 @@
+// 管理端题目接口（列表、详情、预览、保存、删除）。
 package org.dromara.certmuse.question.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

@@ -1,3 +1,4 @@
+// 知识点练习可见节点行（含掌握度与可选题数）。
 package org.dromara.certmuse.assessment.domain;
 
 import java.math.BigDecimal;

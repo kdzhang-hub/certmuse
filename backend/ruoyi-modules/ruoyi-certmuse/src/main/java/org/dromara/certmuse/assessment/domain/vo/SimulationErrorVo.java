@@ -1,3 +1,4 @@
+// 模拟考试错误响应体。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

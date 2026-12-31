@@ -1,3 +1,4 @@
+// 错题记录联合查询行。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

@@ -1,3 +1,4 @@
+// 首次诊断报告行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

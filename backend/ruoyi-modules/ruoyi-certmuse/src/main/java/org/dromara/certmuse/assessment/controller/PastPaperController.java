@@ -1,3 +1,4 @@
+// 历年真题接口：公开浏览与登录后作答。
 package org.dromara.certmuse.assessment.controller;
 
 import cn.dev33.satoken.annotation.SaCheckLogin;

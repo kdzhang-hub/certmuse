@@ -1,3 +1,4 @@
+// 已完成导入批次分页。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import org.dromara.common.core.domain.PageResult;

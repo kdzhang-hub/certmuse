@@ -1,3 +1,4 @@
+// 单元测试：资格版本服务。
 package org.dromara.certmuse.catalog.service;
 
 import static org.assertj.core.api.Assertions.assertThat;

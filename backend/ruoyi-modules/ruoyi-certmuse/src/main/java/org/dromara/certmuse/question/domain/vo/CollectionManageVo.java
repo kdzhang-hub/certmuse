@@ -1,3 +1,4 @@
+// 题集管理页父行及修订摘要。
 package org.dromara.certmuse.question.domain.vo;
 
 import java.math.BigDecimal;

@@ -1,3 +1,4 @@
+// 登录后查看的真题答案解析。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.time.OffsetDateTime;

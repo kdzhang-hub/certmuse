@@ -1,3 +1,4 @@
+// CertMuse 全局异常处理器。
 package org.dromara.certmuse.shared.web;
 
 import cn.dev33.satoken.exception.NotLoginException;
@@ -8,6 +9,7 @@ import jakarta.validation.ConstraintViolationException;
 import jakarta.validation.ElementKind;
 import java.util.List;
 import org.dromara.common.core.domain.R;
+import org.dromara.common.core.exception.ServiceException;
 import org.springframework.core.annotation.Order;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -91,6 +93,14 @@ public class CertMuseExceptionHandler {
     @ExceptionHandler({NotPermissionException.class, NotRoleException.class})
     public ResponseEntity<R<Void>> handleForbidden(RuntimeException exception) {
         return CertMuseErrorResponses.fail(403, "没有访问权限");
+    }
+
+    @ExceptionHandler(ServiceException.class)
+    public ResponseEntity<?> handleServiceException(ServiceException exception) {
+        if (Integer.valueOf(403).equals(exception.getCode())) {
+            return handleForbidden(exception);
+        }
+        return handleUnexpected(exception);
     }
 
     @ExceptionHandler(Exception.class)

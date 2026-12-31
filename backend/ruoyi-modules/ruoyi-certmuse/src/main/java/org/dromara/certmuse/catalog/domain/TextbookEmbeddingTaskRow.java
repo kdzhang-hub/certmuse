@@ -1,3 +1,4 @@
+// 教材向量化任务行。
 package org.dromara.certmuse.catalog.domain;
 
 import lombok.Data;

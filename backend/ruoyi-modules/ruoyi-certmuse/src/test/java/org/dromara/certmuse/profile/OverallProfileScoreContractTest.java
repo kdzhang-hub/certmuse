@@ -1,3 +1,4 @@
+// 契约测试：总评分计算约束。
 package org.dromara.certmuse.profile;
 
 import static org.assertj.core.api.Assertions.assertThat;

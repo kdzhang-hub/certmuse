@@ -1,3 +1,4 @@
+// 清理过期的考试指引幂等记录。
 package org.dromara.certmuse.catalog.support;
 
 import lombok.RequiredArgsConstructor;

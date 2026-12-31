@@ -1,3 +1,4 @@
+// 单元测试：导入任务审计记录。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.catalog.service.ImportProgressPublisher;

@@ -1,3 +1,4 @@
+// 管理端教材原版 PDF 附件接口。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

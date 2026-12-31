@@ -1,3 +1,4 @@
+// 统一错误响应构造（HTTP + R）。
 package org.dromara.certmuse.shared.web;
 
 import java.util.UUID;

@@ -1,3 +1,4 @@
+// 知识点 JSONL 校验（schema、树结构、编码）。
 package org.dromara.certmuse.catalog.validation;
 
 import org.dromara.certmuse.catalog.support.ImportJsonSchema;

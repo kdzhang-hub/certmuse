@@ -1,3 +1,4 @@
+// 已完成导入批次列表项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.OffsetDateTime;

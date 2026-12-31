@@ -1,3 +1,4 @@
+// 每日任务学习内容（教材片段）。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 正式考试通用流程（不读写诊断状态）。
 package org.dromara.certmuse.assessment.service;
 
 import cn.hutool.core.util.IdUtil;

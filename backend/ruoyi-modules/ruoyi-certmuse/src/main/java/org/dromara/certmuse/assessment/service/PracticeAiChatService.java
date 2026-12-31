@@ -1,3 +1,4 @@
+// 题目 AI 答疑会话业务接口。
 package org.dromara.certmuse.assessment.service;
 
 import org.dromara.certmuse.assessment.domain.bo.SendPracticeAiMessageBo;

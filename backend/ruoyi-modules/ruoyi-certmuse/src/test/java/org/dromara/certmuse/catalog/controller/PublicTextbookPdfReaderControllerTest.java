@@ -1,3 +1,4 @@
+// 单元测试：公开教材 PDF 阅读接口。
 package org.dromara.certmuse.catalog.controller;
 
 import static org.assertj.core.api.Assertions.assertThat;

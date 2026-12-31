@@ -1,3 +1,4 @@
+// 模拟考试列表项（安全摘要）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.math.BigDecimal;

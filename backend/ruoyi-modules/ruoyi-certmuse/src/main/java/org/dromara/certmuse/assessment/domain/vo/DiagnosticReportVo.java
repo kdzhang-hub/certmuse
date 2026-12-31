@@ -1,3 +1,4 @@
+// 首次诊断报告内容。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import tools.jackson.databind.JsonNode;

@@ -1,3 +1,4 @@
+// 学员初始目标与诊断状态行。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

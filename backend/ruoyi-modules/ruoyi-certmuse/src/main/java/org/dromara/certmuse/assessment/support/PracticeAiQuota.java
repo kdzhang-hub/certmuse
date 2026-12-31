@@ -1,3 +1,4 @@
+// 基于 Redis 的 AI 生成并发与配额限制。
 package org.dromara.certmuse.assessment.support;
 
 import java.time.Duration;

@@ -1,3 +1,4 @@
+// 单元测试：学习目标服务边界场景。
 package org.dromara.certmuse.learning.service.impl;
 
 import cn.hutool.crypto.digest.DigestUtil;

@@ -1,3 +1,4 @@
+// AI 答疑使用的题目快照上下文行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

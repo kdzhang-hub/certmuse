@@ -1,3 +1,4 @@
+// 错误事实（错题）写入。
 package org.dromara.certmuse.learning.mapper;
 
 import org.apache.ibatis.annotations.Param;

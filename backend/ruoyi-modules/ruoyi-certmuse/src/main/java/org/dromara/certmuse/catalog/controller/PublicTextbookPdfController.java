@@ -1,3 +1,4 @@
+// 公开教材原版 PDF 目录接口。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaIgnore;

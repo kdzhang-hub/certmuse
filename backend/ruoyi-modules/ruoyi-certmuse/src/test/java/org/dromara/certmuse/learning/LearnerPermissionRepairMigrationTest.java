@@ -1,3 +1,4 @@
+// 迁移测试：学员权限修复迁移脚本。
 package org.dromara.certmuse.learning;
 
 import static org.assertj.core.api.Assertions.assertThat;

@@ -1,3 +1,4 @@
+// 正式考试异步出分状态。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

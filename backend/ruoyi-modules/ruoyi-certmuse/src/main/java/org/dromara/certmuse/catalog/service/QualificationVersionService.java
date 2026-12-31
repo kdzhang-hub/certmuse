@@ -1,3 +1,4 @@
+// 资格与考纲版本管理业务接口。
 package org.dromara.certmuse.catalog.service;
 
 import org.dromara.certmuse.catalog.domain.bo.QualificationQueryBo;

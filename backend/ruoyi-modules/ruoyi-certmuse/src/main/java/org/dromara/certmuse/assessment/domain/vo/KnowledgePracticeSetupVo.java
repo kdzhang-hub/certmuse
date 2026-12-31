@@ -1,3 +1,4 @@
+// 知识点练习设置页返回数据。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

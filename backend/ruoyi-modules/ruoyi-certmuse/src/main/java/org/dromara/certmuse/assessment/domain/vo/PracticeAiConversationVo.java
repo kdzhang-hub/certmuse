@@ -1,3 +1,4 @@
+// 题目 AI 答疑会话摘要。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.time.OffsetDateTime;

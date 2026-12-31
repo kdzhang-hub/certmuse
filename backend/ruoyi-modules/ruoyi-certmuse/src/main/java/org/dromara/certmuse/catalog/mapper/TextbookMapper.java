@@ -1,3 +1,4 @@
+// 教材数据库访问。
 package org.dromara.certmuse.catalog.mapper;
 
 import java.time.OffsetDateTime;

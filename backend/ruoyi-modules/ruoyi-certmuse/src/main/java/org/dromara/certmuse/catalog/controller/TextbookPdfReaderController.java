@@ -1,3 +1,4 @@
+// 已授权用户的教材 PDF 在线阅读流接口。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaIgnore;

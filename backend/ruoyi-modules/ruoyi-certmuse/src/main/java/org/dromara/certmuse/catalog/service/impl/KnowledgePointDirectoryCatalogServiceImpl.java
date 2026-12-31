@@ -1,3 +1,4 @@
+// 知识点目录只读查询实现。
 package org.dromara.certmuse.catalog.service.impl;
 
 import java.util.List;

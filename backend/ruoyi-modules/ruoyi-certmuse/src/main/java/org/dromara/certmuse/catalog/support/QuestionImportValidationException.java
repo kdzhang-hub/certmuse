@@ -1,3 +1,4 @@
+// 题目导入内容校验异常。
 package org.dromara.certmuse.catalog.support;
 
 /** Expected content validation failure that must be exposed as an import issue. */

@@ -1,3 +1,4 @@
+// 每日任务作答摘要与导航。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

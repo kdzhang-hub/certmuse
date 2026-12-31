@@ -1,3 +1,4 @@
+// 教材证据检索业务接口（供 AI 使用）。
 package org.dromara.certmuse.catalog.service;
 
 import java.util.List;

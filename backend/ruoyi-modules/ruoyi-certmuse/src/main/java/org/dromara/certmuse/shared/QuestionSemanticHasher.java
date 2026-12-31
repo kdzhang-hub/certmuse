@@ -1,3 +1,4 @@
+// 题目内容指纹计算（用于判重）。
 package org.dromara.certmuse.shared;
 
 import cn.hutool.crypto.digest.DigestUtil;

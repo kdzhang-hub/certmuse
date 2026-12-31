@@ -1,3 +1,4 @@
+// 单元测试：首次诊断异常处理。
 package org.dromara.certmuse.assessment.controller;
 
 import org.dromara.certmuse.assessment.support.DiagnosticException;

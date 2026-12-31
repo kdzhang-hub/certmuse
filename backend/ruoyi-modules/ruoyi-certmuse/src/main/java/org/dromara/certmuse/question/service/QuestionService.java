@@ -1,3 +1,4 @@
+// 题目修订与草稿管理业务接口。
 package org.dromara.certmuse.question.service;
 
 import org.dromara.certmuse.question.domain.bo.QuestionQueryBo;

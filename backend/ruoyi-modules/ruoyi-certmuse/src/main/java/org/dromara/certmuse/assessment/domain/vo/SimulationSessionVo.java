@@ -1,3 +1,4 @@
+// 模拟考试会话状态与题目导航。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.time.OffsetDateTime;

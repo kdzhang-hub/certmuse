@@ -1,3 +1,4 @@
+// 考纲版本选项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 /**

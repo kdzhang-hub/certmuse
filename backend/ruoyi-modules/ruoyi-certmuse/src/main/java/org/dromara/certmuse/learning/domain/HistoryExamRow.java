@@ -1,3 +1,4 @@
+// 已完成考试会话行。
 package org.dromara.certmuse.learning.domain;
 
 import java.math.BigDecimal;

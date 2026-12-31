@@ -1,3 +1,4 @@
+// 每日任务异常统一转换为 TASK_* 错误响应。
 package org.dromara.certmuse.assessment.controller;
 
 import java.util.List;

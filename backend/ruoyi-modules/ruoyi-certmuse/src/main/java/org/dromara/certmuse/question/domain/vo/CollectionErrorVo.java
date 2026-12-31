@@ -1,3 +1,4 @@
+// 题集业务错误响应。
 package org.dromara.certmuse.question.domain.vo;
 
 import java.util.List;

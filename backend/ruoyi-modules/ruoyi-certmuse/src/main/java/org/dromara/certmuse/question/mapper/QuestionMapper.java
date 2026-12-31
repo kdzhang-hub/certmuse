@@ -1,3 +1,4 @@
+// 题目数据库访问。
 package org.dromara.certmuse.question.mapper;
 
 import org.apache.ibatis.annotations.Param;

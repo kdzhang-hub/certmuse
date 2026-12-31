@@ -1,3 +1,4 @@
+// 单元测试：主观题答案校验。
 package org.dromara.certmuse.assessment.support;
 
 import static org.assertj.core.api.Assertions.assertThat;

@@ -1,3 +1,4 @@
+// 历年真题异常统一处理（不泄露试题内容）。
 package org.dromara.certmuse.assessment.controller;
 
 import java.util.List;

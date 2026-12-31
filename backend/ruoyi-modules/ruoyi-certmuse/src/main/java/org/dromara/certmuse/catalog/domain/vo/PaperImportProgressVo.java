@@ -1,3 +1,4 @@
+// 试卷导入进度。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.math.BigDecimal;

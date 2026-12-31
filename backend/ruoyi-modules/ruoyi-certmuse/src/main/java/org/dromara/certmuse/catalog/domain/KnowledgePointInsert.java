@@ -1,3 +1,4 @@
+// 待批量插入的知识点行。
 package org.dromara.certmuse.catalog.domain;
 
 /**

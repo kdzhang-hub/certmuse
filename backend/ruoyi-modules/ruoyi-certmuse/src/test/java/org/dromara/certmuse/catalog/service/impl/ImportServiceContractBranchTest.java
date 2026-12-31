@@ -1,3 +1,4 @@
+// 单元测试：导入服务契约分支。
 package org.dromara.certmuse.catalog.service.impl;
 
 import org.dromara.certmuse.catalog.domain.CmIdempotencyRecord;

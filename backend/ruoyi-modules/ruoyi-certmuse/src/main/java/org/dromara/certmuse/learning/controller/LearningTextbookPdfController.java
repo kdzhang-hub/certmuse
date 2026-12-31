@@ -1,3 +1,4 @@
+// 学员查看教材原版 PDF 接口。
 package org.dromara.certmuse.learning.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

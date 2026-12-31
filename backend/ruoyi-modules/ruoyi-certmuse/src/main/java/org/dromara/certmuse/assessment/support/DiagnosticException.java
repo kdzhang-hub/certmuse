@@ -1,3 +1,4 @@
+// 首次诊断业务异常（已脱敏）。
 package org.dromara.certmuse.assessment.support;
 
 import lombok.Getter;

@@ -1,3 +1,4 @@
+// 已完成考试的题目与得分行。
 package org.dromara.certmuse.learning.domain;
 
 import java.math.BigDecimal;

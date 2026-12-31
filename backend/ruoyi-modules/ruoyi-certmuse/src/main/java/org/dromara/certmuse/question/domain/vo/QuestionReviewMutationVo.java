@@ -1,3 +1,4 @@
+// 题目审核状态变更结果。
 package org.dromara.certmuse.question.domain.vo;
 
 /**

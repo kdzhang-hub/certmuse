@@ -1,3 +1,4 @@
+// 已完成每日任务行。
 package org.dromara.certmuse.learning.domain;
 
 import java.time.OffsetDateTime;

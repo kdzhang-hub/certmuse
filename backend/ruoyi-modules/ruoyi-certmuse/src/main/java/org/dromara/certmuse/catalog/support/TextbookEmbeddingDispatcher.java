@@ -1,3 +1,4 @@
+// 教材向量化任务调度。
 package org.dromara.certmuse.catalog.support;
 
 import lombok.RequiredArgsConstructor;

@@ -1,3 +1,4 @@
+// 知识点目录错误响应。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.util.List;

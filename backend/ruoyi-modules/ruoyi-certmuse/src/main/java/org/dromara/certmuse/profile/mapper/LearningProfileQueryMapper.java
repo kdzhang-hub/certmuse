@@ -1,3 +1,4 @@
+// 学习画像查询 Mapper。
 package org.dromara.certmuse.profile.mapper;
 
 import org.apache.ibatis.annotations.Mapper;

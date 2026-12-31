@@ -1,3 +1,4 @@
+// 集成测试：学习历史 SQL（需 PostgreSQL 测试库）。
 package org.dromara.certmuse.learning.mapper;
 
 import static org.assertj.core.api.Assertions.assertThat;

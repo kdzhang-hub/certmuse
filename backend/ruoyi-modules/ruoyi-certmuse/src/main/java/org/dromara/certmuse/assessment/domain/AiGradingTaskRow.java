@@ -1,3 +1,4 @@
+// AI 评分任务数据行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

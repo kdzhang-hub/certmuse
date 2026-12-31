@@ -1,3 +1,4 @@
+// 单元测试：模拟考试接口的权限与路由。
 package org.dromara.certmuse.assessment.controller;
 
 import static org.assertj.core.api.Assertions.assertThat;

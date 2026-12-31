@@ -1,3 +1,4 @@
+// 检索命中的教材证据片段。
 package org.dromara.certmuse.catalog.domain;
 
 import java.math.BigDecimal;

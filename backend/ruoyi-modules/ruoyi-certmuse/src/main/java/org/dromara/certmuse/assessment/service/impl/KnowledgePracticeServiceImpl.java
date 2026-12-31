@@ -1,3 +1,4 @@
+// 知识点练习设置与会话冻结实现。
 package org.dromara.certmuse.assessment.service.impl;
 
 import cn.hutool.core.util.IdUtil;

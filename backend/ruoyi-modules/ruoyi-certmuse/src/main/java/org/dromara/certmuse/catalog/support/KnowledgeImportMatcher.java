@@ -1,3 +1,4 @@
+// 知识点匹配建议算法（按科目隔离）。
 package org.dromara.certmuse.catalog.support;
 
 import lombok.RequiredArgsConstructor;

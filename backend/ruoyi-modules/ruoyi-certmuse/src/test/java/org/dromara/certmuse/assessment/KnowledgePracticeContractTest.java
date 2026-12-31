@@ -1,3 +1,4 @@
+// 契约测试：知识点练习接口约束。
 package org.dromara.certmuse.assessment;
 
 import static org.assertj.core.api.Assertions.assertThat;

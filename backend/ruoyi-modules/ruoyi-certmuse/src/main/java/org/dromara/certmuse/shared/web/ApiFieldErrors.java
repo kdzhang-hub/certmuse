@@ -1,3 +1,4 @@
+// 参数校验错误码映射工具。
 package org.dromara.certmuse.shared.web;
 
 import java.util.List;

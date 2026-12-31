@@ -1,3 +1,4 @@
+// 契约测试：正式考试接口静态约束。
 package org.dromara.certmuse.assessment;
 
 import static org.assertj.core.api.Assertions.assertThat;

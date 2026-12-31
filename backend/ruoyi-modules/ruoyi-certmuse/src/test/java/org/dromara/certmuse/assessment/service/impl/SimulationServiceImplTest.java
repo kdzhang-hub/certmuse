@@ -1,3 +1,4 @@
+// 单元测试：模拟考试业务实现。
 package org.dromara.certmuse.assessment.service.impl;
 
 import static org.assertj.core.api.Assertions.assertThat;

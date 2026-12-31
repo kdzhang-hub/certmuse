@@ -1,3 +1,4 @@
+// 单元测试：AI 包依赖边界检查。
 package org.dromara.certmuse.ai;
 
 import static org.assertj.core.api.Assertions.assertThat;

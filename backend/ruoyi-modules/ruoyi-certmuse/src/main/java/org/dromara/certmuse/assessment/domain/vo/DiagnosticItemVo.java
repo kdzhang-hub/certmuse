@@ -1,3 +1,4 @@
+// 首次诊断题目（不含答案与解析）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import com.fasterxml.jackson.annotation.JsonInclude;

@@ -1,3 +1,4 @@
+// 单元测试：AI 答疑内容安全策略。
 package org.dromara.certmuse.assessment.support;
 
 import static org.assertj.core.api.Assertions.assertThat;

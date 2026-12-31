@@ -1,3 +1,4 @@
+// 题集写操作幂等记录行。
 package org.dromara.certmuse.question.domain;
 
 import lombok.Data;

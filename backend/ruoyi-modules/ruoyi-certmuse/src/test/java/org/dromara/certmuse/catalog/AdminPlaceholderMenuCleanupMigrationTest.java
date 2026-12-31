@@ -1,3 +1,4 @@
+// 迁移测试：清理管理端占位菜单的迁移脚本。
 package org.dromara.certmuse.catalog;
 
 import static org.assertj.core.api.Assertions.assertThat;

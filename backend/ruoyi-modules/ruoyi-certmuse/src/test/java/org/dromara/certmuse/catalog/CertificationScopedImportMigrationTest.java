@@ -1,3 +1,4 @@
+// 迁移测试：按证书隔离导入的迁移脚本。
 package org.dromara.certmuse.catalog;
 
 import org.junit.jupiter.api.Test;

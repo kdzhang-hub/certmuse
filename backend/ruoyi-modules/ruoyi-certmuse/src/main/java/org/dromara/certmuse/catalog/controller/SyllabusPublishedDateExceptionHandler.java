@@ -1,3 +1,4 @@
+// 考纲发布日期接口的异常处理。
 package org.dromara.certmuse.catalog.controller;
 
 import java.util.List;

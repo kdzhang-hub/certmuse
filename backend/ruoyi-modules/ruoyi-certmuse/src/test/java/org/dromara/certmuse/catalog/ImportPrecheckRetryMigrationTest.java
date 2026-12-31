@@ -1,3 +1,4 @@
+// 迁移测试：导入预检重试相关表结构迁移。
 package org.dromara.certmuse.catalog;
 
 import org.junit.jupiter.api.Tag;

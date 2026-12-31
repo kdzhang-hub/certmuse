@@ -1,116 +1,76 @@
 @echo off
-setlocal EnableExtensions EnableDelayedExpansion
+chcp 65001 >nul
+setlocal EnableExtensions
 
-rem Build and start CertMuse from the repository root.
-rem Usage:
-rem   start.bat        Rebuild the current workspace, verify services, and open the app.
-rem Set CERTMUSE_NO_PAUSE=1 when invoking non-interactively.
+rem CertMuse one-click startup for Windows + Docker Desktop.
+rem Double-click to build and start all services, then open the browser.
+rem Set CERTMUSE_NO_PAUSE=1 to skip the final pause; CERTMUSE_NO_BROWSER=1 to skip opening the browser.
 
-set "PROJECT_ROOT=%~dp0"
-if not "%~1"=="" (
-    echo Usage: %~nx0
-    exit /b 2
-)
+cd /d "%~dp0"
 
+echo ============================================================
+echo   知沐 CertMuse 一键启动
+echo ============================================================
 echo.
-echo [1/4] Checking remote status and fingerprinting the current workspace...
-pushd "%PROJECT_ROOT%" || exit /b 1
-git fetch origin develop
-set "FETCH_RESULT=%ERRORLEVEL%"
-if not "%FETCH_RESULT%"=="0" (
-    echo [WARN] Unable to check origin/develop. Continuing with the current workspace.
-) else (
-    set "REMOTE_AHEAD="
-    for /f "delims=" %%I in ('git rev-list --count HEAD..origin/develop') do set "REMOTE_AHEAD=%%I"
-    if not "!REMOTE_AHEAD!"=="0" echo [WARN] Current code is behind origin/develop by !REMOTE_AHEAD! commit^(s^). Continuing with the current version.
-)
-popd
-set "SOURCE_REVISION="
-for /f "usebackq delims=" %%I in (`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%PROJECT_ROOT%tools\ops\get-local-source-revision.ps1"`) do set "SOURCE_REVISION=%%I"
-if not defined SOURCE_REVISION (
-    echo Unable to fingerprint the current workspace. Existing services were not changed.
+
+where docker >nul 2>&1
+if errorlevel 1 (
+    echo [错误] 未找到 docker 命令，请先安装并启动 Docker Desktop。
     goto :failed
 )
-set "CERTMUSE_SOURCE_REVISION=%SOURCE_REVISION%"
-echo Source revision: %SOURCE_REVISION%
-
-echo.
-echo [2/4] Building Docker application images with reusable caches...
-pushd "%PROJECT_ROOT%infra\docker" || exit /b 1
-docker compose build --pull backend frontend
-set "COMPOSE_RESULT=%ERRORLEVEL%"
-popd
-if not "%COMPOSE_RESULT%"=="0" (
-    echo Docker image build failed.
-    set "FAILURE_CODE=%COMPOSE_RESULT%"
-    goto :failed
-)
-set "SOURCE_REVISION_AFTER="
-for /f "usebackq delims=" %%I in (`powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%PROJECT_ROOT%tools\ops\get-local-source-revision.ps1"`) do set "SOURCE_REVISION_AFTER=%%I"
-if not "%SOURCE_REVISION_AFTER%"=="%SOURCE_REVISION%" (
-    echo Source files changed during the build. Existing services were not changed.
-    echo Run start.bat again to build one consistent revision.
+docker info >nul 2>&1
+if errorlevel 1 (
+    echo [错误] Docker 引擎尚未就绪，请先打开 Docker Desktop 并等待其启动完成。
     goto :failed
 )
 
-echo.
-echo [3/4] Starting infrastructure and applying local database migrations...
-pushd "%PROJECT_ROOT%infra\docker" || exit /b 1
-docker compose up -d postgres redis minio minio-init
-set "INFRA_RESULT=%ERRORLEVEL%"
-if "%INFRA_RESULT%"=="0" (
-    set "MINIO_INIT_ID="
-    for /f "delims=" %%I in ('docker compose ps -a -q minio-init') do set "MINIO_INIT_ID=%%I"
-    if not defined MINIO_INIT_ID (
-        set "INFRA_RESULT=1"
-    ) else (
-        docker container wait !MINIO_INIT_ID! >nul
-        for /f "delims=" %%I in ('docker inspect !MINIO_INIT_ID! --format "{{.State.ExitCode}}"') do set "MINIO_INIT_EXIT=%%I"
-        if not "!MINIO_INIT_EXIT!"=="0" set "INFRA_RESULT=1"
+set "COMPOSE_DIR=%~dp0docker"
+if not exist "%COMPOSE_DIR%\compose.yml" (
+    echo [错误] 未找到 docker\compose.yml，请确认 CertMuse 文件夹完整。
+    goto :failed
+)
+if not exist "%COMPOSE_DIR%\.env" (
+    copy /Y "%COMPOSE_DIR%\.env.example" "%COMPOSE_DIR%\.env" >nul
+    if errorlevel 1 (
+        echo [错误] 无法生成 docker\.env 配置文件。
+        goto :failed
     )
 )
-if "%INFRA_RESULT%"=="0" docker compose up -d --wait --wait-timeout 180 postgres redis minio
-if "%INFRA_RESULT%"=="0" set "INFRA_RESULT=%ERRORLEVEL%"
-popd
-if not "%INFRA_RESULT%"=="0" (
-    echo Infrastructure services did not become healthy.
-    set "FAILURE_CODE=%INFRA_RESULT%"
-    goto :failed
+
+set "FRONTEND_PORT=3000"
+for /f "usebackq tokens=1,* delims==" %%A in ("%COMPOSE_DIR%\.env") do if /i "%%A"=="FRONTEND_PORT" set "FRONTEND_PORT=%%B"
+
+docker image inspect certmuse-postgres:latest certmuse-backend:latest certmuse-frontend:latest >nul 2>&1
+if errorlevel 1 (
+    echo [1/2] 首次运行：正在构建镜像并启动服务，需要几分钟，请耐心等待...
+    echo.
+    docker compose --project-directory "%COMPOSE_DIR%" -f "%COMPOSE_DIR%\compose.yml" up -d --build --wait --wait-timeout 900
+) else (
+    echo [1/2] 正在启动服务...
+    echo.
+    docker compose --project-directory "%COMPOSE_DIR%" -f "%COMPOSE_DIR%\compose.yml" up -d --wait --wait-timeout 900
 )
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%PROJECT_ROOT%tools\ops\migrate-local-database.ps1"
-if not "%ERRORLEVEL%"=="0" (
-    echo Local database migration failed. Application startup is incomplete.
-    set "FAILURE_CODE=%ERRORLEVEL%"
+if errorlevel 1 (
+    echo.
+    echo [错误] 服务启动失败。可在 docker 目录执行以下命令查看原因：
+    echo     docker compose ps -a
+    echo     docker compose logs --tail 80 backend
     goto :failed
 )
 
+set "APP_URL=http://localhost:%FRONTEND_PORT%/"
 echo.
-echo [4/4] Replacing and verifying application services...
-pushd "%PROJECT_ROOT%infra\docker" || exit /b 1
-docker compose up -d --force-recreate --wait --wait-timeout 180 backend frontend
-set "APP_RESULT=%ERRORLEVEL%"
-popd
-if not "%APP_RESULT%"=="0" (
-    echo Application services did not become healthy. Run "docker compose logs backend" in infra\docker for details.
-    set "FAILURE_CODE=%APP_RESULT%"
-    goto :failed
-)
-
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%PROJECT_ROOT%tools\ops\verify-local-startup.ps1" -ComposeDirectory "%PROJECT_ROOT%infra\docker" -SourceRevision "%SOURCE_REVISION%" -OpenBrowser
-set "VERIFY_RESULT=%ERRORLEVEL%"
-if not "%VERIFY_RESULT%"=="0" (
-    echo Application verification failed. The browser was not opened.
-    set "FAILURE_CODE=%VERIFY_RESULT%"
-    goto :failed
-)
-
+echo [2/2] 服务已就绪，访问地址：%APP_URL%
+if not defined CERTMUSE_NO_BROWSER start "" "%APP_URL%"
 echo.
-echo CertMuse is running and has been opened in your default browser.
+echo 管理端：%APP_URL%login       用户名 admin          密码 CertMuse2026!
+echo 学员端：%APP_URL%learning    用户名 coursestudent  密码 CertMuse2026!
+echo.
+echo 停止服务：进入 docker 目录执行 docker compose stop
+if not defined CERTMUSE_NO_PAUSE pause
 exit /b 0
 
 :failed
-if not defined FAILURE_CODE set "FAILURE_CODE=1"
 echo.
-echo CertMuse startup stopped with exit code %FAILURE_CODE%.
 if not defined CERTMUSE_NO_PAUSE pause
-exit /b %FAILURE_CODE%
+exit /b 1

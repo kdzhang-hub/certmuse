@@ -1,3 +1,4 @@
+// 向题目 AI 提问的请求体（含选中文本）。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.NotBlank;

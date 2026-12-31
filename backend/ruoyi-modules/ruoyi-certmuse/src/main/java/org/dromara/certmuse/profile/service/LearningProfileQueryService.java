@@ -1,3 +1,4 @@
+// 学习画像查询业务接口。
 package org.dromara.certmuse.profile.service;
 
 import org.dromara.certmuse.profile.domain.vo.OverallScoreVo;

@@ -1,3 +1,4 @@
+// 学习历史数据库查询。
 package org.dromara.certmuse.learning.mapper;
 
 import java.time.OffsetDateTime;

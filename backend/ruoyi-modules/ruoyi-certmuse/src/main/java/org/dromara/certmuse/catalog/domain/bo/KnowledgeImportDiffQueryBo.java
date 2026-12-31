@@ -1,3 +1,4 @@
+// 知识导入差异列表查询条件。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import jakarta.validation.constraints.DecimalMax;

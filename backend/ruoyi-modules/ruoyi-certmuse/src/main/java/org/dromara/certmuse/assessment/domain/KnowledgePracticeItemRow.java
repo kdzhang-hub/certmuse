@@ -1,3 +1,4 @@
+// 知识点练习冻结题目及已提交答案行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

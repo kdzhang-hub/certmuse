@@ -1,3 +1,4 @@
+// 单元测试：首次诊断学员主流程。
 package org.dromara.certmuse.assessment.service.impl;
 
 import org.dromara.certmuse.assessment.domain.DiagnosticCountRow;

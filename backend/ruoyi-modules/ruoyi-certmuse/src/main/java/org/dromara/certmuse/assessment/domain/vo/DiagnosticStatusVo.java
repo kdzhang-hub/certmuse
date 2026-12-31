@@ -1,3 +1,4 @@
+// 首次诊断状态（阶段、失败信息）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

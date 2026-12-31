@@ -1,3 +1,4 @@
+// 错题订正题目及提交结果行。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

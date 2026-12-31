@@ -1,3 +1,4 @@
+// 学员初始流程状态查询。
 package org.dromara.certmuse.learning.mapper;
 
 import org.apache.ibatis.annotations.Mapper;

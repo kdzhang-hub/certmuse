@@ -1,3 +1,4 @@
+// 学习历史查询业务接口。
 package org.dromara.certmuse.learning.service;
 
 import org.dromara.certmuse.learning.domain.bo.HistoryExamQueryBo;

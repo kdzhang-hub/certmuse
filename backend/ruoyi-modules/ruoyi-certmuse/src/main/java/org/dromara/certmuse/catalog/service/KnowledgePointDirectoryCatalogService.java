@@ -1,3 +1,4 @@
+// 学员知识点目录只读查询接口。
 package org.dromara.certmuse.catalog.service;
 
 import java.util.List;

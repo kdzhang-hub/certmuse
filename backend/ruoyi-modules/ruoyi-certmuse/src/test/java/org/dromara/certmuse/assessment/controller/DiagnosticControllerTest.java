@@ -1,3 +1,4 @@
+// 单元测试：首次诊断接口的权限与路由。
 package org.dromara.certmuse.assessment.controller;
 
 import org.dromara.certmuse.assessment.domain.bo.DiagnosticDraftBo;

@@ -1,3 +1,4 @@
+// 题目 ZIP 导入的上下文选项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.util.List;

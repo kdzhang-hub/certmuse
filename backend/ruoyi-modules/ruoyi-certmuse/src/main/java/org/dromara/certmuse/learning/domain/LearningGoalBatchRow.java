@@ -1,3 +1,4 @@
+// 学习目标的考试批次快照行。
 package org.dromara.certmuse.learning.domain;
 
 import java.time.LocalDate;

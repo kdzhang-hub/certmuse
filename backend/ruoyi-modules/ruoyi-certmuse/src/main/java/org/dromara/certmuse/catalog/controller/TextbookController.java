@@ -1,3 +1,4 @@
+// 管理端教材管理接口（列表、详情、发布、下线、内容块等）。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

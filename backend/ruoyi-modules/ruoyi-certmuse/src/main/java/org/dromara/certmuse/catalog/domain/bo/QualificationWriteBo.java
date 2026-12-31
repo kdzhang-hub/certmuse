@@ -1,3 +1,4 @@
+// 资格新增/修改参数。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import jakarta.validation.constraints.Min;

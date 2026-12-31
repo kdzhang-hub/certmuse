@@ -1,3 +1,4 @@
+// 资格列表查询条件。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import lombok.Data;

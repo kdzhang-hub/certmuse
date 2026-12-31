@@ -5,7 +5,6 @@ import cn.hutool.captcha.generator.CodeGenerator;
 import cn.hutool.captcha.generator.RandomGenerator;
 import cn.hutool.core.img.GraphicsUtil;
 import cn.hutool.core.img.ImgUtil;
-import cn.hutool.core.util.ObjectUtil;
 import cn.hutool.core.util.RandomUtil;
 
 import java.awt.*;
@@ -99,7 +98,7 @@ public class WaveAndCircleCaptcha extends AbstractCaptcha {
         try {
             drawString(g, code);
             // 扭曲
-            shear(g, this.width, this.height, ObjectUtil.defaultIfNull(this.background, Color.WHITE));
+            shear(image);
             drawInterfere(g);
         } finally {
             g.dispose();
@@ -200,66 +199,32 @@ public class WaveAndCircleCaptcha extends AbstractCaptcha {
     }
 
     /**
-     * 扭曲
-     *
-     * @param g     {@link Graphics}
-     * @param w1    w1
-     * @param h1    h1
-     * @param color 颜色
+     * 从原图反向取样，避免在同一画布上调用原生 copyArea 时发生重叠拷贝。
+     * 波幅随画布大小限制，避免字符被移出边界。
      */
-    private void shear(Graphics g, int w1, int h1, Color color) {
-        shearX(g, w1, h1, color);
-        shearY(g, w1, h1, color);
-    }
-
-    /**
-     * X坐标扭曲
-     *
-     * @param g     {@link Graphics}
-     * @param w1    宽
-     * @param h1    高
-     * @param color 颜色
-     */
-    private void shearX(Graphics g, int w1, int h1, Color color) {
-
-        int period = RandomUtil.randomInt(this.width);
-
-        int frames = 1;
-        int phase = RandomUtil.randomInt(2);
-
-        for (int i = 0; i < h1; i++) {
-            double d = (double) (period >> 1) * Math.sin((double) i / (double) period + (6.2831853071795862D * (double) phase) / (double) frames);
-            g.copyArea(0, i, w1, 1, (int) d, 0);
-            g.setColor(color);
-            g.drawLine((int) d, i, 0, i);
-            g.drawLine((int) d + w1, i, w1, i);
+    private void shear(BufferedImage image) {
+        ThreadLocalRandom random = RandomUtil.getRandom();
+        double phaseX = random.nextDouble(2 * Math.PI);
+        double phaseY = random.nextDouble(2 * Math.PI);
+        int[] offsetX = new int[height];
+        int[] offsetY = new int[width];
+        for (int y = 0; y < height; y++) {
+            offsetX[y] = (int) Math.round(width * 0.025 * Math.sin(2 * Math.PI * y / height + phaseX));
+        }
+        for (int x = 0; x < width; x++) {
+            offsetY[x] = (int) Math.round(height * 0.05 * Math.sin(4 * Math.PI * x / width + phaseY));
         }
 
-    }
-
-    /**
-     * Y坐标扭曲
-     *
-     * @param g     {@link Graphics}
-     * @param w1    宽
-     * @param h1    高
-     * @param color 颜色
-     */
-    private void shearY(Graphics g, int w1, int h1, Color color) {
-
-        int period = RandomUtil.randomInt(this.height >> 1);
-
-        int frames = 20;
-        int phase = 7;
-        for (int i = 0; i < w1; i++) {
-            double d = (double) (period >> 1) * Math.sin((double) i / (double) period + (6.2831853071795862D * (double) phase) / (double) frames);
-            g.copyArea(i, 0, 1, h1, 0, (int) d);
-            g.setColor(color);
-            // 擦除原位置的痕迹
-            g.drawLine(i, (int) d, i, 0);
-            g.drawLine(i, (int) d + h1, i, h1);
+        int[] source = image.getRGB(0, 0, width, height, null, 0, width);
+        int[] row = new int[width];
+        int fill = background == null ? 0 : background.getRGB();
+        for (int y = 0; y < height; y++) {
+            for (int x = 0; x < width; x++) {
+                int sx = x - offsetX[y];
+                int sy = y - offsetY[x];
+                row[x] = sx >= 0 && sx < width && sy >= 0 && sy < height ? source[sy * width + sx] : fill;
+            }
+            image.setRGB(0, y, width, 1, row, 0, width);
         }
-
     }
-
 }

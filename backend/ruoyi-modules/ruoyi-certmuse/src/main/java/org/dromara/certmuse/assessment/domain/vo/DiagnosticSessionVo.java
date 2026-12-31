@@ -1,3 +1,4 @@
+// 首次诊断会话（进度、导航、状态）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

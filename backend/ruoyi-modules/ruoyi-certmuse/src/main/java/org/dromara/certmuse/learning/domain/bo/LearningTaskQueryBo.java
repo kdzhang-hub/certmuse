@@ -1,3 +1,4 @@
+// 学习任务池查询条件。
 package org.dromara.certmuse.learning.domain.bo;
 
 import jakarta.validation.constraints.Max;

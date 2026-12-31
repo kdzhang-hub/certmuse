@@ -1,3 +1,4 @@
+// 题目相关的行记录对象。
 package org.dromara.certmuse.question.domain;
 
 import lombok.Data;

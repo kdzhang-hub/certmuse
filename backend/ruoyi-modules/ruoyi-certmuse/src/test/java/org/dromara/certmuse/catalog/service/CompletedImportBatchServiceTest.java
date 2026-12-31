@@ -1,3 +1,4 @@
+// 单元测试：已完成导入批次服务。
 package org.dromara.certmuse.catalog.service;
 
 import org.dromara.certmuse.catalog.domain.bo.CompletedImportBatchQueryBo;

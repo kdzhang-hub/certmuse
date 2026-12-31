@@ -1,3 +1,4 @@
+// 单元测试：诊断结果异步处理（数据稀疏场景）。
 package org.dromara.certmuse.assessment.support;
 
 import org.dromara.certmuse.assessment.domain.DiagnosticItemRow;

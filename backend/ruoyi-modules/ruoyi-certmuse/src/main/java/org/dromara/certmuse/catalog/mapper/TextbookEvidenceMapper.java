@@ -1,3 +1,4 @@
+// 教材证据检索与向量化任务数据访问。
 package org.dromara.certmuse.catalog.mapper;
 
 import java.util.List;

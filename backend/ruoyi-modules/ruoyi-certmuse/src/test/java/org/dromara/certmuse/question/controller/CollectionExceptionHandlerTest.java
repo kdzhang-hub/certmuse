@@ -1,3 +1,4 @@
+// 单元测试：题集异常处理。
 package org.dromara.certmuse.question.controller;
 
 import org.dromara.certmuse.question.domain.vo.CollectionErrorVo;

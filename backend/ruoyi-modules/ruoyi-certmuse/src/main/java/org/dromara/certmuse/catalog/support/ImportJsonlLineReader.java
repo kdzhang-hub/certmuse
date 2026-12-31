@@ -1,3 +1,4 @@
+// JSONL 逐行读取工具。
 package org.dromara.certmuse.catalog.support;
 
 import java.io.ByteArrayOutputStream;

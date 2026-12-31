@@ -1,3 +1,4 @@
+// 管理端资格与考纲版本接口（M01）。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

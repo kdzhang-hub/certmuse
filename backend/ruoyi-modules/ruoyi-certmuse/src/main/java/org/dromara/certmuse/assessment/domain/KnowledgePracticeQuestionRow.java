@@ -1,3 +1,4 @@
+// 可用于创建练习的合格题目行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

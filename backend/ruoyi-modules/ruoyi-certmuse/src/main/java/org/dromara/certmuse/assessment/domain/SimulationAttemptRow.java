@@ -1,3 +1,4 @@
+// 模拟考试作答会话/题目行。
 package org.dromara.certmuse.assessment.domain;
 
 import java.time.OffsetDateTime;

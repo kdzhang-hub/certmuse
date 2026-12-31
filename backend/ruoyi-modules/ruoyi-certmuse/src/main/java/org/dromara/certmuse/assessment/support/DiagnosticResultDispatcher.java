@@ -1,3 +1,4 @@
+// 首次诊断结果异步处理（分阶段落库）。
 package org.dromara.certmuse.assessment.support;
 
 import cn.hutool.core.util.IdUtil;
@@ -159,7 +160,7 @@ public class DiagnosticResultDispatcher {
         BigDecimal total = items.stream().map(item -> item.getScore() == null ? BigDecimal.ZERO : item.getScore())
             .reduce(BigDecimal.ZERO, BigDecimal::add);
         BigDecimal max = items.stream().map(DiagnosticItemRow::getReportScore).reduce(BigDecimal.ZERO, BigDecimal::add);
-        String subjectScores = VersionedJsonDocumentFactory.json(jsonMapper, AssessmentJsonSchema.DIAGNOSTIC_REPORT, Map.of("totalQuestions", 50,
+        String subjectScores = VersionedJsonDocumentFactory.json(jsonMapper, AssessmentJsonSchema.DIAGNOSTIC_REPORT, Map.of("totalQuestions", items.size(),
             "correctCount", correct, "unansweredCount", unanswered, "subjects", subjects.entrySet().stream()
                 .map(e -> Map.of("examSubjectId", String.valueOf(e.getKey()), "questionCount", e.getValue()[0], "correctCount", e.getValue()[1])).toList()));
         String summary = VersionedJsonDocumentFactory.json(jsonMapper, AssessmentJsonSchema.DIAGNOSTIC_REPORT, Map.of("knowledgePoints", List.of(),
@@ -197,11 +198,16 @@ public class DiagnosticResultDispatcher {
             for (Long leafId : mappedLeaves) byLeaf.computeIfAbsent(leafId, ignored -> new ArrayList<>()).add(item);
         }
         if (byLeaf.isEmpty() && !partial) throw new IllegalStateException("diagnostic has no frozen leaf knowledge mapping");
+        Map<Long, DiagnosticLeafRow> leafLabels = new TreeMap<>();
+        for (DiagnosticLeafRow label : mapper.selectLeafLabels(new ArrayList<>(frozenMappedLeaves.keySet()))) leafLabels.put(label.getId(), label);
         Map<Long, List<LeafResult>> subjectResults = new TreeMap<>();
         List<Map<String, Object>> knowledgeSummary = new ArrayList<>();
         long sequence = 1;
         for (Map.Entry<Long, List<DiagnosticItemRow>> entry : byLeaf.entrySet()) {
             DiagnosticLeafRow leaf = frozenMappedLeaves.get(entry.getKey());
+            DiagnosticLeafRow label = leafLabels.get(entry.getKey());
+            String knowledgeTitle = label == null ? "" : ((label.getSyllabusNumber() == null ? "" : label.getSyllabusNumber())
+                + " " + (label.getSyllabusTitle() == null ? "" : label.getSyllabusTitle())).trim();
             List<BigDecimal> evidence = new ArrayList<>();
             List<EvidenceFact> facts = new ArrayList<>();
             int correctCount = 0;
@@ -230,7 +236,7 @@ public class DiagnosticResultDispatcher {
             long profileId = mapper.upsertKnowledgeProfile(IdUtil.getSnowflakeNextId(), session.getUserId(), session.getGoalId(), leaf.getId(), ability, evidence.size(), confidence, status, session.getRuleVersionId());
             mapper.insertKnowledgeChange(IdUtil.getSnowflakeNextId(), profileId, settlementId, session.getRuleVersionId(),
                 "diagnostic-change-" + session.getId() + '-' + leaf.getId(), VersionedJsonDocumentFactory.json(jsonMapper, AssessmentJsonSchema.PROFILE_CHANGE, Map.of("ability", ability, "status", status, "confidence", confidence)));
-            LeafResult result = new LeafResult(leaf, ability, confidence, status, evidence.size(), correctCount);
+            LeafResult result = new LeafResult(leaf, ability, confidence, status, evidence.size(), correctCount, knowledgeTitle);
             subjectResults.computeIfAbsent(leaf.getExamSubjectId(), ignored -> new ArrayList<>()).add(result);
             knowledgeSummary.add(result.report());
         }
@@ -280,8 +286,8 @@ public class DiagnosticResultDispatcher {
         String confidence = assessed.stream().allMatch(result -> "medium".equals(result.confidence())) ? "medium" : "low";
         return new SubjectMetrics(ability, coverage, mediumHighCoverage, core == assessedCore, confidence);
     }
-    private record LeafResult(DiagnosticLeafRow leaf, BigDecimal ability, String confidence, String status, int questionCount, int correctCount) {
-        Map<String, Object> report() { return Map.of("knowledgePointId", String.valueOf(leaf.getId()), "ability", ability, "status", status, "confidence", confidence, "correctCount", correctCount, "questionCount", questionCount); }
+    private record LeafResult(DiagnosticLeafRow leaf, BigDecimal ability, String confidence, String status, int questionCount, int correctCount, String knowledgeTitle) {
+        Map<String, Object> report() { return Map.of("knowledgePointId", String.valueOf(leaf.getId()), "knowledgePointTitle", knowledgeTitle, "ability", ability, "status", status, "confidence", confidence, "correctCount", correctCount, "questionCount", questionCount); }
     }
     private record EvidenceFact(DiagnosticItemRow item, boolean correct, BigDecimal raw, BigDecimal coefficient) { }
     private record SubjectMetrics(BigDecimal ability, BigDecimal coverage, BigDecimal mediumHighCoverage, boolean coreCovered, String confidence) { }

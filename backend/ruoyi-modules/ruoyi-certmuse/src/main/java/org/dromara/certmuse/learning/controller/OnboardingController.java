@@ -1,3 +1,4 @@
+// 学员初始流程状态接口。
 package org.dromara.certmuse.learning.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

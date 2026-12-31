@@ -1,3 +1,4 @@
+// 正式考试结果任务的异步调度。
 package org.dromara.certmuse.assessment.support;
 
 import lombok.RequiredArgsConstructor;

@@ -1,3 +1,4 @@
+// 知识导入差异分页。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 题目历史详情（历次作答与订正）。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.math.BigDecimal;

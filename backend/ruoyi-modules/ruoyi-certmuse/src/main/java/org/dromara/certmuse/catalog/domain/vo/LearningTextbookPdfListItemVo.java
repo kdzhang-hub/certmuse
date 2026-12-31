@@ -1,3 +1,4 @@
+// 学员可见的教材 PDF 列表项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.OffsetDateTime;

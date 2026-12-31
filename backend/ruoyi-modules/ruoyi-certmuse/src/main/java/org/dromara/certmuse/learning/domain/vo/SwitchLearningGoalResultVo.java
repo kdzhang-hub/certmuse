@@ -1,3 +1,4 @@
+// 切换学习目标结果。
 package org.dromara.certmuse.learning.domain.vo;
 
 /** Result of an atomic learner goal switch. */

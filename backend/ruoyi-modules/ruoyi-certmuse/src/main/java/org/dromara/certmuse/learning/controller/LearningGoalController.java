@@ -1,3 +1,4 @@
+// 首次学习目标设置接口。
 package org.dromara.certmuse.learning.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

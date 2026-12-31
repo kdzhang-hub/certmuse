@@ -1,3 +1,4 @@
+// 模拟考试业务异常。
 package org.dromara.certmuse.assessment.support;
 
 import java.util.List;

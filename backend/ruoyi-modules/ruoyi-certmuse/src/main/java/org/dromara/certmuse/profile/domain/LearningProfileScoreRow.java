@@ -1,3 +1,4 @@
+// 学员总评分行。
 package org.dromara.certmuse.profile.domain;
 
 import java.math.BigDecimal;

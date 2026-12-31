@@ -1,3 +1,4 @@
+// 资格卡片信息。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.OffsetDateTime;

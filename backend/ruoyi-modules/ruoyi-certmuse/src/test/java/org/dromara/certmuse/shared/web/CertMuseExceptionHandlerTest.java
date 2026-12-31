@@ -1,3 +1,4 @@
+// 单元测试：全局异常处理器。
 package org.dromara.certmuse.shared.web;
 
 import static org.assertj.core.api.Assertions.assertThat;

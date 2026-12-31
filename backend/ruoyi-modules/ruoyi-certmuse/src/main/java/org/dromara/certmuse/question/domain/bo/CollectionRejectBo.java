@@ -1,3 +1,4 @@
+// 驳回题集修订的请求。
 package org.dromara.certmuse.question.domain.bo;
 
 import jakarta.validation.constraints.NotBlank;

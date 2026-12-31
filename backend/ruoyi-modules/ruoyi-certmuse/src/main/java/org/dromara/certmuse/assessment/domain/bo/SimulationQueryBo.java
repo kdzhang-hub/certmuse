@@ -1,3 +1,4 @@
+// 模拟试卷列表查询条件。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.Max;

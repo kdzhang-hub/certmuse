@@ -1,3 +1,4 @@
+// 迁移测试：试卷导入约束迁移。
 package org.dromara.certmuse.catalog;
 
 import org.junit.jupiter.api.Tag;

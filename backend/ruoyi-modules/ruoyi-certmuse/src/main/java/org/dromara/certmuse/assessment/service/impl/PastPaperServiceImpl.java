@@ -1,3 +1,4 @@
+// 历年真题业务实现（开考后只读冻结快照）。
 package org.dromara.certmuse.assessment.service.impl;
 
 import cn.hutool.core.util.IdUtil;

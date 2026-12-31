@@ -1,3 +1,4 @@
+// 管理端教材原版 PDF 元信息。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.OffsetDateTime;

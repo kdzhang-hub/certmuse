@@ -1,4 +1,4 @@
---- # Isolated local demo services supplied by infra/docker/compose.yml.
+--- # Isolated local demo services supplied by docker/compose.yml.
 spring:
   datasource:
     type: com.zaxxer.hikari.HikariDataSource

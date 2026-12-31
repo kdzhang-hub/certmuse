@@ -1,3 +1,4 @@
+// 正式考试交卷的请求体（乐观锁）。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.NotNull;

@@ -1,3 +1,4 @@
+// 导入响应构造工具。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.certmuse.catalog.domain.vo.ImportErrorVo;

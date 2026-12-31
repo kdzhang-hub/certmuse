@@ -1,3 +1,4 @@
+// 单元测试：导入文件存储适配。
 package org.dromara.certmuse.catalog.support;
 
 import org.dromara.common.oss.client.OssClient;

@@ -1,3 +1,4 @@
+// 强化练习轮次记录行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

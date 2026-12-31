@@ -1,3 +1,4 @@
+// 单元测试：导入持久化分支覆盖。
 package org.dromara.certmuse.catalog.service;
 
 import org.dromara.certmuse.catalog.domain.CmImportBatch;

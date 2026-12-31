@@ -1,3 +1,4 @@
+// 单元测试：诊断计时租约 SQL 映射。
 package org.dromara.certmuse.assessment;
 
 import org.dromara.certmuse.assessment.domain.DiagnosticTimerLeaseRow;

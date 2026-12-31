@@ -1,3 +1,4 @@
+// 考试历史查询条件。
 package org.dromara.certmuse.learning.domain.bo;
 
 import java.time.LocalDate;

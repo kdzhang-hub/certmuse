@@ -1,3 +1,4 @@
+// 导入批次投影。
 package org.dromara.certmuse.catalog.domain;
 
 import java.math.BigDecimal;

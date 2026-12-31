@@ -1,3 +1,4 @@
+// 导入时的科目映射。
 package org.dromara.certmuse.catalog.domain.bo;
 
 /**

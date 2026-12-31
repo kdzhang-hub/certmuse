@@ -1,3 +1,4 @@
+// 单元测试：本地数据库迁移清单校验。
 package org.dromara.certmuse;
 
 import static org.assertj.core.api.Assertions.assertThat;

@@ -1,3 +1,4 @@
+// 已完成导入按类型计数。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import com.fasterxml.jackson.annotation.JsonProperty;

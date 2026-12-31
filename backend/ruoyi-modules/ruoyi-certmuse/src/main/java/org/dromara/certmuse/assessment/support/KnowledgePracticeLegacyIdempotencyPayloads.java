@@ -1,3 +1,4 @@
+// 旧版知识点练习幂等负载兼容。
 package org.dromara.certmuse.assessment.support;
 
 import tools.jackson.databind.json.JsonMapper;

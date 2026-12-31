@@ -1,3 +1,4 @@
+// 导入批次列表筛选项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.util.List;

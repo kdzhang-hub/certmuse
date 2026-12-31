@@ -1,3 +1,4 @@
+// 教材证据检索范围。
 package org.dromara.certmuse.catalog.domain;
 
 import java.util.List;

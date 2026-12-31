@@ -1,3 +1,4 @@
+// 真题考试成绩结果。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

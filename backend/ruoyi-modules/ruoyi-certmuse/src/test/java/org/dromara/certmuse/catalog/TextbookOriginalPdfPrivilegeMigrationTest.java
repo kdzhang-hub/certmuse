@@ -1,3 +1,4 @@
+// 迁移测试：教材原版 PDF 权限迁移。
 package org.dromara.certmuse.catalog;
 
 import static org.assertj.core.api.Assertions.assertThat;

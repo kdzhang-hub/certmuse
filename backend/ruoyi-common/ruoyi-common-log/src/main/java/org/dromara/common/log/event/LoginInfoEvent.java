@@ -2,6 +2,8 @@ package org.dromara.common.log.event;
 
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.Data;
+import org.dromara.common.core.utils.ServletUtils;
+import org.dromara.common.satoken.utils.LoginHelper;
 
 import java.io.Serial;
 import java.io.Serializable;
@@ -33,10 +35,16 @@ public class LoginInfoEvent implements Serializable {
      */
     private String message;
 
-    /**
-     * 请求体
-     */
-    private HttpServletRequest request;
+    private String clientIp;
+    private String userAgent;
+    private String clientId;
+
+    /** 在发布事件前提取日志字段，避免异步监听器访问已回收的请求。 */
+    public void setRequest(HttpServletRequest request) {
+        clientIp = request == null ? null : ServletUtils.getClientIP(request);
+        userAgent = request == null ? null : request.getHeader("User-Agent");
+        clientId = request == null ? null : request.getHeader(LoginHelper.CLIENT_KEY);
+    }
 
     /**
      * 其他参数

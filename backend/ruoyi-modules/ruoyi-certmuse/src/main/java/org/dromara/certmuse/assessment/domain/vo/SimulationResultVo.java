@@ -1,3 +1,4 @@
+// 模拟考试结果汇总。
 package org.dromara.certmuse.assessment.domain.vo;
 
 /** Safe aggregate result for a finished simulation session. */

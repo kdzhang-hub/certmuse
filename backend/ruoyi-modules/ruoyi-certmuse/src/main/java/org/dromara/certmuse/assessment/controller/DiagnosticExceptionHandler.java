@@ -1,3 +1,4 @@
+// 首次诊断异常统一转换为诊断错误响应。
 package org.dromara.certmuse.assessment.controller;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 每日任务历史详情。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.math.BigDecimal;

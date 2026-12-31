@@ -1,3 +1,4 @@
+// 计时事件确认返回。
 package org.dromara.certmuse.assessment.domain.vo;
 
 /** Redacted timing acknowledgement; clients derive display-only countdowns locally. */

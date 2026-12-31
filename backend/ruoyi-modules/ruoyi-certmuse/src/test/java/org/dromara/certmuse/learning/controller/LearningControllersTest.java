@@ -1,3 +1,4 @@
+// 单元测试：学习相关接口参数绑定。
 package org.dromara.certmuse.learning.controller;
 
 import org.dromara.certmuse.learning.domain.bo.CreateLearningGoalBo;

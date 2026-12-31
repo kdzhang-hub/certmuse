@@ -1,3 +1,4 @@
+// 真题计时事件确认。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.time.OffsetDateTime;

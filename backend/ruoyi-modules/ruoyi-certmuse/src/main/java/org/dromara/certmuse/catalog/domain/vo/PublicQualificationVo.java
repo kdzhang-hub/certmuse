@@ -1,3 +1,4 @@
+// 公开网站的资格目录项。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import java.time.LocalDate;

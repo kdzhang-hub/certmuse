@@ -1,3 +1,4 @@
+// 单元测试：初始流程状态计算。
 package org.dromara.certmuse.learning.service.impl;
 
 import org.dromara.certmuse.learning.domain.OnboardingRow;

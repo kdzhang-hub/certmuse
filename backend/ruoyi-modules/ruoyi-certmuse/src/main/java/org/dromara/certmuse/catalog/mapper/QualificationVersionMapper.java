@@ -1,3 +1,4 @@
+// 资格与考纲版本数据库访问。
 package org.dromara.certmuse.catalog.mapper;
 
 import java.time.LocalDate;

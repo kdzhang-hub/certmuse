@@ -1,3 +1,4 @@
+// 真题设置页筛选项（资格、科目）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 单元测试：导入任务进度更新。
 package org.dromara.certmuse.catalog.support;
 
 import org.junit.jupiter.api.Tag;

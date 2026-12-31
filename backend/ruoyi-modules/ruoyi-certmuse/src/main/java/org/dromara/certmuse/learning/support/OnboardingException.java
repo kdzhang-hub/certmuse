@@ -1,3 +1,4 @@
+// 初始流程状态异常。
 package org.dromara.certmuse.learning.support;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 已完成导入批次的查询条件。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import jakarta.validation.constraints.Max;

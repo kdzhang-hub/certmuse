@@ -1,3 +1,4 @@
+// 真题操作成功的幂等响应记录行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

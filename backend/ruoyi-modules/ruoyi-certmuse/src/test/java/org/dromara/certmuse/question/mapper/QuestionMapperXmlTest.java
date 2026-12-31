@@ -1,3 +1,4 @@
+// 单元测试：题目 Mapper XML。
 package org.dromara.certmuse.question.mapper;
 
 import org.apache.ibatis.builder.xml.XMLMapperBuilder;

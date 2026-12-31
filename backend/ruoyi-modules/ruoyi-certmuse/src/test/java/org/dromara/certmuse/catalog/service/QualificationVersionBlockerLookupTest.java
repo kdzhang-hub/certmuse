@@ -1,3 +1,4 @@
+// 单元测试：资格删除阻塞项查询。
 package org.dromara.certmuse.catalog.service;
 
 import java.util.List;

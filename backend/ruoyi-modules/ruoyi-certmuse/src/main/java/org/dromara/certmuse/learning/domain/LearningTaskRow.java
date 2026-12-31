@@ -1,3 +1,4 @@
+// 学习任务行（含题目 ID 列表）。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

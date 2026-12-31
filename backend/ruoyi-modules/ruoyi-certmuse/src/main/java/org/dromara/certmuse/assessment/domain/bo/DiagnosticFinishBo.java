@@ -1,3 +1,4 @@
+// 确认交卷的请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.Min;

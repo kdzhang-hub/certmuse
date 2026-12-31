@@ -1,3 +1,4 @@
+// 主观题（案例/论文）作答与得分校验。
 package org.dromara.certmuse.assessment.support;
 
 import java.math.BigDecimal;

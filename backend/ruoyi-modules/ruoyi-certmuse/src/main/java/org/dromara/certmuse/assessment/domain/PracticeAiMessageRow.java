@@ -1,3 +1,4 @@
+// AI 答疑消息行。
 package org.dromara.certmuse.assessment.domain;
 
 import java.time.OffsetDateTime;

@@ -1,3 +1,4 @@
+// 公开真题题目展示（无答案、无解析）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

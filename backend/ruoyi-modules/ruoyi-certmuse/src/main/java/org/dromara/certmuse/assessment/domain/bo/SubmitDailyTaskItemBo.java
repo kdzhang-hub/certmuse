@@ -1,3 +1,4 @@
+// 提交每日任务单题答案的请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.Valid;

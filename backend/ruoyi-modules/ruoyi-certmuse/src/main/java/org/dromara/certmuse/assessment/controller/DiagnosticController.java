@@ -1,3 +1,4 @@
+// 首次诊断接口：预检、开始、答题、暂停、交卷与报告。
 package org.dromara.certmuse.assessment.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

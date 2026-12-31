@@ -1,3 +1,4 @@
+// 错题订正旧版幂等负载兼容。
 package org.dromara.certmuse.learning.support;
 
 import java.util.List;

@@ -1,3 +1,4 @@
+// 知识树业务实现（含发布、删除与文件清理）。
 package org.dromara.certmuse.catalog.service.impl;
 
 import java.util.List;

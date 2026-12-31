@@ -1,3 +1,4 @@
+// 管理端题目修订审核接口。
 package org.dromara.certmuse.question.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

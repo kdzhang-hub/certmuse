@@ -80,7 +80,17 @@
     <insert id="insertJob">insert into cm_async_job(id,job_type,business_key,payload,status,max_attempts) values(#{id},'DIAGNOSTIC_RESULT_PIPELINE',#{businessKey},#{payload}::jsonb,'queued',3) on conflict(job_type,business_key) do nothing</insert>
     <select id="selectJob" resultType="org.dromara.certmuse.assessment.domain.DiagnosticJobRow">select id,status,payload::text,last_error from cm_async_job where job_type='DIAGNOSTIC_RESULT_PIPELINE' and business_key=#{businessKey}</select>
     <update id="retryJob">update cm_async_job set status='queued',attempt_count=0,next_run_time=now(),last_error=null,finished_time=null,update_time=now() where job_type='DIAGNOSTIC_RESULT_PIPELINE' and business_key=#{businessKey} and status='failed'</update>
-    <select id="selectReport" resultType="org.dromara.certmuse.assessment.domain.DiagnosticReportRow">select status,subject_scores::text,profile_summary::text from cm_assessment_report where user_id=#{userId} and session_id=#{sessionId} and report_type='initial_diagnosis' order by id desc limit 1</select>
+    <select id="selectReport" resultType="org.dromara.certmuse.assessment.domain.DiagnosticReportRow">
+        select r.status,
+               (case when sq.question_count > 0
+                   then jsonb_set(r.subject_scores, '{totalQuestions}', to_jsonb(sq.question_count))
+                   else r.subject_scores end)::text as subject_scores,
+               r.profile_summary::text
+        from cm_assessment_report r
+        cross join lateral (
+            select count(*) question_count from cm_session_question q where q.session_id=r.session_id
+        ) sq
+        where r.user_id=#{userId} and r.session_id=#{sessionId} and r.report_type='initial_diagnosis' order by id desc limit 1</select>
     <select id="countSessionProfileEvidence" resultType="int">select count(*) from cm_learning_evidence where session_id=#{sessionId} and is_valid=true</select>
     <select id="selectDiagnosticIdempotency" resultType="org.dromara.certmuse.assessment.domain.DiagnosticIdempotencyRow">select id,payload_hash,status,response_body::text from cm_idempotency_record where request_id=#{requestId} and action_code like 'DIAGNOSTIC_%' limit 1</select>
     <insert id="insertIdempotency">insert into cm_idempotency_record(id,action_code,request_id,payload_hash,status,expires_time) values(#{id},#{action},#{requestId},#{hash},'processing',now()+interval '24 hours')</insert>
@@ -90,7 +100,7 @@
         where id=(select id from cm_async_job where job_type='DIAGNOSTIC_RESULT_PIPELINE' and status='queued' and next_run_time&lt;=now() and attempt_count&lt;max_attempts order by id for update skip locked limit 1)
         returning id,status,payload::text,last_error
     </select>
-    <update id="succeedJob">update cm_async_job set status='succeeded',payload=jsonb_set(payload,'{stage}','\"COMPLETED\"'::jsonb),finished_time=now(),lease_until=null,update_time=now() where id=#{id} and status='running'</update>
+    <update id="succeedJob">update cm_async_job set status='succeeded',payload=jsonb_set(payload,'{stage}','"COMPLETED"'::jsonb),finished_time=now(),lease_until=null,update_time=now() where id=#{id} and status='running'</update>
     <update id="failJob">update cm_async_job set status='failed',finished_time=now(),lease_until=null,last_error=#{error},update_time=now() where id=#{id} and status='running'</update>
     <select id="selectSubmittedItems" resultType="org.dromara.certmuse.assessment.domain.DiagnosticItemRow">
         select aa.id answer_id,qa.id attempt_id,sq.id session_question_id,sq.question_revision_id,
@@ -107,6 +117,10 @@
         select kp.id,kp.exam_subject_id,kp.importance from cm_learning_session s
         join cm_knowledge_point kp on kp.syllabus_version_id=s.syllabus_version_id and kp.del_flag='0'
         where s.id=#{sessionId} and not exists (select 1 from cm_knowledge_point child where child.parent_id=kp.id and child.del_flag='0')
+    </select>
+    <select id="selectLeafLabels" resultType="org.dromara.certmuse.assessment.domain.DiagnosticLeafRow">
+        select kp.id,kp.syllabus_number,kp.syllabus_title from cm_knowledge_point kp where kp.id in
+        <foreach collection="ids" item="id" open="(" separator="," close=")">#{id}</foreach>
     </select>
     <update id="scoreAnswer">update cm_attempt_answer set score=#{score},max_score=#{max},score_rate=#{rate},grading_status='graded',graded_time=now(),update_time=now() where id=#{answerId} and grading_status='pending'</update>
     <update id="scoreSubjectiveAnswer">update cm_attempt_answer set score=#{score},max_score=#{max},score_rate=#{rate},grading_status='graded',grading_result=#{result}::jsonb,graded_time=now(),update_time=now() where id=#{answerId} and grading_status in ('pending','grading')</update>

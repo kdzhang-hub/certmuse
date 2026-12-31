@@ -1,3 +1,4 @@
+// 任务池使用的当前目标行。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

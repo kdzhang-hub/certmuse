@@ -1,3 +1,4 @@
+// 题目异常统一处理。
 package org.dromara.certmuse.question.controller;
 
 import org.dromara.certmuse.question.domain.vo.QuestionErrorVo;

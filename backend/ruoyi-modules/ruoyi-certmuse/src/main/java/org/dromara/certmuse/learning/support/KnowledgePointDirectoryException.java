@@ -1,3 +1,4 @@
+// 知识点目录业务异常。
 package org.dromara.certmuse.learning.support;
 
 import java.util.List;

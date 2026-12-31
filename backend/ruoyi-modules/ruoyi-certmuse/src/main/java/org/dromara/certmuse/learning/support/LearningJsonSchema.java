@@ -1,3 +1,4 @@
+// 学习领域 JSON 契约版本。
 package org.dromara.certmuse.learning.support;
 
 import org.dromara.certmuse.shared.schema.JsonSchemaVersion;

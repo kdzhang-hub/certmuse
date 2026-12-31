@@ -1,3 +1,4 @@
+// 单元测试：导入模型序列化。
 package org.dromara.certmuse.catalog.domain.vo;
 
 import org.junit.jupiter.api.Tag;

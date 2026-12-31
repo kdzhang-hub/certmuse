@@ -1,3 +1,4 @@
+// 教材证据混合检索实现（全文+向量融合排序）。
 package org.dromara.certmuse.catalog.service.impl;
 
 import java.math.BigDecimal;

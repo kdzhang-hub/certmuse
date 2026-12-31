@@ -1,3 +1,4 @@
+// 提交错题订正答案的请求参数。
 package org.dromara.certmuse.learning.domain.bo;
 
 import jakarta.validation.Valid;

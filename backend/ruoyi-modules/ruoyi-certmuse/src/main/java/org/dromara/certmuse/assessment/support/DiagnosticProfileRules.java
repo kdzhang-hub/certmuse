@@ -1,3 +1,4 @@
+// 首次诊断结果画像的计算规则。
 package org.dromara.certmuse.assessment.support;
 
 import java.math.BigDecimal;

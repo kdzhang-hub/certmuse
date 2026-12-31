@@ -1,3 +1,4 @@
+// AI 答疑消息分页。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

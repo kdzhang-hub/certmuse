@@ -1,3 +1,4 @@
+// 模拟试卷考试说明（不含题目与评分内容）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.math.BigDecimal;

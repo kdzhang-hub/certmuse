@@ -1,3 +1,4 @@
+// 首次诊断计时租约行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

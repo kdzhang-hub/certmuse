@@ -1,3 +1,4 @@
+// 迁移测试：内容导入权限的迁移脚本。
 package org.dromara.certmuse.catalog;
 
 import static org.assertj.core.api.Assertions.assertThat;

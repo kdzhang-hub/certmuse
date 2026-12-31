@@ -1,3 +1,4 @@
+// 管理端内容导入接口。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaCheckPermission;

@@ -1,3 +1,4 @@
+// 考核领域 JSON 数据契约版本定义。
 package org.dromara.certmuse.assessment.support;
 
 import org.dromara.certmuse.shared.schema.JsonSchemaVersion;

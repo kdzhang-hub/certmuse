@@ -1,3 +1,4 @@
+// 单元测试：正式考试引擎流程。
 package org.dromara.certmuse.assessment.service;
 
 import static org.assertj.core.api.Assertions.assertThat;

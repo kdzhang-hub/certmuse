@@ -1,3 +1,4 @@
+// 学习目标行。
 package org.dromara.certmuse.learning.domain;
 
 import java.time.LocalDate;

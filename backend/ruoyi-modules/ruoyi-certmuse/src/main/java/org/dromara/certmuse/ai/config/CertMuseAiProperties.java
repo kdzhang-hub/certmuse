@@ -1,3 +1,4 @@
+// 题目 AI 答疑的配置项。
 package org.dromara.certmuse.ai.config;
 
 import java.time.Duration;

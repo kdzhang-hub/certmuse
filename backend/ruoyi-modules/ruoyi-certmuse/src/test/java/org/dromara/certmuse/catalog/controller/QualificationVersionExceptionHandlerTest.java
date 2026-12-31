@@ -1,3 +1,4 @@
+// 单元测试：资格版本异常处理。
 package org.dromara.certmuse.catalog.controller;
 
 import org.dromara.certmuse.catalog.domain.bo.QualificationWriteBo;

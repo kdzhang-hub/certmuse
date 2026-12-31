@@ -1,3 +1,4 @@
+// 每日任务历史分页。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.time.OffsetDateTime;

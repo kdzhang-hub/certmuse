@@ -1,3 +1,4 @@
+// 教材证据召回候选行。
 package org.dromara.certmuse.catalog.domain;
 
 import java.math.BigDecimal;

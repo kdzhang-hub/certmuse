@@ -1,3 +1,4 @@
+// 单元测试：学习画像接口。
 package org.dromara.certmuse.profile.controller;
 
 import static org.assertj.core.api.Assertions.assertThat;

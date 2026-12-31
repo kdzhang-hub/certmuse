@@ -1,3 +1,4 @@
+// 任务池操作幂等记录行。
 package org.dromara.certmuse.learning.domain;
 
 import lombok.Data;

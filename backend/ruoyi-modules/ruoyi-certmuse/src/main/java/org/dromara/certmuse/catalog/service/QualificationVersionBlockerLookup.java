@@ -1,3 +1,4 @@
+// 资格删除失败后查询阻塞项。
 package org.dromara.certmuse.catalog.service;
 
 import java.util.List;

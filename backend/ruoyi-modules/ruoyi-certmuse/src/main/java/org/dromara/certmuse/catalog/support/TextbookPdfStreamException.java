@@ -1,3 +1,4 @@
+// 教材 PDF 流读取异常。
 package org.dromara.certmuse.catalog.support;
 
 /** Safe stream-boundary failures that must not expose private object details. */

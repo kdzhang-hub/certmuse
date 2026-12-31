@@ -1,3 +1,4 @@
+// 错题订正历史事件行。
 package org.dromara.certmuse.learning.domain;
 
 import java.time.OffsetDateTime;

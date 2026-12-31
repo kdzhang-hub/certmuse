@@ -1,3 +1,4 @@
+// 错题订正单题判分结果。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.util.List;

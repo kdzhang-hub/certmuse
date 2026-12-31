@@ -1,3 +1,4 @@
+// 单元测试：正式考试评分阈值规则。
 package org.dromara.certmuse.assessment.service;
 
 import static org.assertj.core.api.Assertions.assertThat;

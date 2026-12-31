@@ -1,3 +1,4 @@
+// 单元测试：诊断结果异步处理主流程。
 package org.dromara.certmuse.assessment.support;
 
 import org.dromara.certmuse.assessment.domain.DiagnosticJobRow;

@@ -1,3 +1,4 @@
+// 单元测试：模拟考试请求参数绑定。
 package org.dromara.certmuse.assessment.controller;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;

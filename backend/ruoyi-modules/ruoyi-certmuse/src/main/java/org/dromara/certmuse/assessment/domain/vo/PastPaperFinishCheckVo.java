@@ -1,3 +1,4 @@
+// 真题交卷前检查摘要。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.time.OffsetDateTime;

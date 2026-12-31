@@ -1,3 +1,4 @@
+// 首次诊断预检返回（目标、状态、阻塞项）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

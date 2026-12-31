@@ -1,3 +1,4 @@
+// 按题目快照创建评分细则与批改任务。
 package org.dromara.certmuse.assessment.support;
 
 import cn.hutool.core.util.IdUtil;

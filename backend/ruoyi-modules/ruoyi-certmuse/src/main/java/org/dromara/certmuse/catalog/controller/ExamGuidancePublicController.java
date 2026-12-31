@@ -1,3 +1,4 @@
+// 公开（免登录）考试指引接口。
 package org.dromara.certmuse.catalog.controller;
 
 import cn.dev33.satoken.annotation.SaIgnore;

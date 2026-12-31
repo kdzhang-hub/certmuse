@@ -1,3 +1,4 @@
+// 教材内容块查询条件。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import lombok.Data;

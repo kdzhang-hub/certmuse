@@ -1,3 +1,4 @@
+// 知识导入差异的批量人工决策请求。
 package org.dromara.certmuse.catalog.domain.bo;
 
 import jakarta.validation.Valid;

@@ -1,3 +1,4 @@
+// 每日任务题目（含提交结果）。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

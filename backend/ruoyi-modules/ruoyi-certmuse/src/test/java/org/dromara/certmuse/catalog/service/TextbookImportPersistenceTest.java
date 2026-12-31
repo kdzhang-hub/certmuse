@@ -1,3 +1,4 @@
+// 单元测试：教材导入持久化。
 package org.dromara.certmuse.catalog.service;
 
 import org.dromara.certmuse.catalog.domain.CmImportBatch;

@@ -1,3 +1,4 @@
+// 可选资格与考纲筛选项行。
 package org.dromara.certmuse.assessment.domain;
 
 import java.time.LocalDate;

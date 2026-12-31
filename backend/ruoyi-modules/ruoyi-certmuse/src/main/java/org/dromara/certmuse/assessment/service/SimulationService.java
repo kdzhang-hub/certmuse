@@ -1,3 +1,4 @@
+// 模拟考试展示与开考业务接口（U13）。
 package org.dromara.certmuse.assessment.service;
 
 import org.dromara.certmuse.assessment.domain.bo.SimulationQueryBo;

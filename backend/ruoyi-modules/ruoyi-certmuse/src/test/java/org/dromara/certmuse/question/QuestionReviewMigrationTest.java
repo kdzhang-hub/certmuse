@@ -1,3 +1,4 @@
+// 迁移测试：题目审核表迁移。
 package org.dromara.certmuse.question;
 
 import org.junit.jupiter.api.Tag;

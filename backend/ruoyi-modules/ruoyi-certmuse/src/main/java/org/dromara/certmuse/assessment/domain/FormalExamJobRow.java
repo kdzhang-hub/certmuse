@@ -1,3 +1,4 @@
+// 正式考试结果处理任务行。
 package org.dromara.certmuse.assessment.domain;
 
 import lombok.Data;

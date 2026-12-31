@@ -1,3 +1,4 @@
+// 开始模拟考试的请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.DecimalMax;

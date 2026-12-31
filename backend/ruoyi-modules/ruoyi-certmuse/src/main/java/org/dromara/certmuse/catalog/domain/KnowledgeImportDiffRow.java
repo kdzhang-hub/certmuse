@@ -1,3 +1,4 @@
+// 知识导入差异内部投影。
 package org.dromara.certmuse.catalog.domain;
 
 import lombok.Data;

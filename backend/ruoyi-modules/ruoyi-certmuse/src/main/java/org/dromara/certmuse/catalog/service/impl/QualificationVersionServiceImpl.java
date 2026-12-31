@@ -1,3 +1,4 @@
+// 资格与考纲版本管理实现。
 package org.dromara.certmuse.catalog.service.impl;
 
 import cn.hutool.core.util.IdUtil;

@@ -1,3 +1,4 @@
+// 创建首个学习目标的请求参数。
 package org.dromara.certmuse.learning.domain.bo;
 
 import com.fasterxml.jackson.annotation.JsonAnySetter;

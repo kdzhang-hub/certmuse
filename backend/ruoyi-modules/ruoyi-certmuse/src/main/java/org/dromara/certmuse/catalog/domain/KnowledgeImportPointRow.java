@@ -1,3 +1,4 @@
+// 导入对账用知识点行。
 package org.dromara.certmuse.catalog.domain;
 
 import lombok.Data;

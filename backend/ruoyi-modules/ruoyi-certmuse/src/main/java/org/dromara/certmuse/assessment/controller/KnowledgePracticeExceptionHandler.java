@@ -1,3 +1,4 @@
+// 知识点练习异常统一转换为错误响应。
 package org.dromara.certmuse.assessment.controller;
 
 import java.util.List;

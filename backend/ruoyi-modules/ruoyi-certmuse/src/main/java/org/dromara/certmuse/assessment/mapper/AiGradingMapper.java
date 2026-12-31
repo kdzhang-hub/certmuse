@@ -1,3 +1,4 @@
+// AI 评分任务的数据库访问。
 package org.dromara.certmuse.assessment.mapper;
 
 import org.apache.ibatis.annotations.Param;

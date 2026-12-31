@@ -1,3 +1,4 @@
+// 知识点练习会话摘要与答题卡。
 package org.dromara.certmuse.assessment.domain.vo;
 
 import java.util.List;

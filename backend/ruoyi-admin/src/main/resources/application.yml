@@ -334,7 +334,7 @@ easy-es:
       refresh-policy: immediate
 
 --- # SnailJob 分布式任务调度
-# 本地 Compose 第一阶段栈不包含 SnailJob Server（见 infra/docker/README.md），默认关闭。
+# 本地 Compose 第一阶段栈不包含 SnailJob Server（见 docker/README.md），默认关闭。
 # 即使关闭，测试任务类 TestBroadcastJob 仍会被组件扫描并注入客户端端口，故 port 必须提供。
 # 启用时改为 true 并补充 server-host、server-port、token、namespace、group 等连接配置。
 snail-job:

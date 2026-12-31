@@ -1,3 +1,4 @@
+// 考试结果摘要。
 package org.dromara.certmuse.learning.domain.vo;
 
 import java.math.BigDecimal;

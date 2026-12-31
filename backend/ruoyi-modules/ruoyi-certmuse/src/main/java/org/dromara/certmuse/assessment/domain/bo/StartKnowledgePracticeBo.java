@@ -1,3 +1,4 @@
+// 开始知识点练习的请求体。
 package org.dromara.certmuse.assessment.domain.bo;
 
 import jakarta.validation.constraints.Min;
